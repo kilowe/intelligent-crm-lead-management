@@ -2,7 +2,7 @@ COMPOSE := docker compose
 TOOLS := $(COMPOSE) run --rm --user $(shell id -u):$(shell id -g) tools
 
 .PHONY: env up down destroy logs status test lint demo benchmark report requeue \
-        hubspot-discover hubspot-setup hubspot-smoke
+        hubspot-discover hubspot-setup hubspot-smoke hubspot-demo
 
 env: .env
 
@@ -54,3 +54,7 @@ hubspot-setup:   ## Create the two unique key properties in the test account
 
 hubspot-smoke:   ## Opt-in: write three fictional leads to the test account
 	$(COMPOSE) run --rm --no-deps tools python -m scripts.hubspot_smoke_test --confirm-portal $(PORTAL)
+
+hubspot-demo: env  ## Opt-in: send a small fictional batch through the whole application to the test account
+	CRM_BACKEND=hubspot $(COMPOSE) up -d --build --wait api worker
+	CRM_BACKEND=hubspot $(TOOLS) python -m scripts.hubspot_demo --confirm-portal $(PORTAL)

@@ -5,7 +5,9 @@ import pytest
 
 from app.crm.base import CompanyData, ContactData, CRMError, DealData, ErrorCategory
 from app.crm.hubspot import HubSpotCRM
+from scripts import hubspot_demo
 from scripts.hubspot_smoke_test import run
+from scripts.seed_leads import expected_objects
 from tests.fake_hubspot import PORTAL, STAGE_MAP, TOKEN, FakeHubSpot, error
 
 COMPANY = CompanyData("oakmere.example.com", "Oakmere", None)
@@ -227,3 +229,21 @@ def test_smoke_test_logic(remote, capsys):
         "deals": 3,
     }
     assert TOKEN not in capsys.readouterr().out
+
+
+def test_batch_covers_every_kind_of_submission():
+    records = hubspot_demo.batch()
+    assert {r["expected"]["outcome"] for r in records} == {"accepted", "duplicate", "review", "invalid"}
+    assert any(r["expected"].get("replayed") for r in records)
+    assert expected_objects(records) == {"company": 20, "contact": 20, "deal": 16}
+
+
+def test_batch_check_notices_duplicates_and_ignores_other_records():
+    def deals(*keys):
+        rows = [{"id": str(i), "ilm_lead_key": k} for i, k in enumerate(keys)]
+        return {"companies": [], "contacts": [{"id": "9", "email": "sample@example.org"}], "deals": rows}
+
+    found = hubspot_demo.ours(deals("L-hs-0001", None))
+    assert found == {"company": {}, "contact": {}, "deal": {"L-hs-0001": "0"}}
+    with pytest.raises(SystemExit, match="DUPLICATES"):
+        hubspot_demo.ours(deals("L-hs-0001", "L-hs-0001"))
