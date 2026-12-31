@@ -98,13 +98,15 @@ class HubSpotCRM:
         """Creates the two key properties, or confirms that they exist and are unique."""
         self.verify_account()
         outcome = {}
-        for object_type, name, label, group in (
-            ("companies", COMPANY_KEY, "Lead app company key", "companyinformation"),
-            ("deals", DEAL_KEY, "Lead app lead key", "dealinformation"),
+        for object_type, name, label, neighbour in (
+            ("companies", COMPANY_KEY, "Lead app company key", "domain"),
+            ("deals", DEAL_KEY, "Lead app lead key", "dealname"),
         ):
             path = f"/crm/properties/{API_VERSION}/{object_type}"
             existing = self._request("GET", f"{path}/{name}", none_on_404=True)
             if existing is None:
+                # Group names are not guessed: ours goes where a standard property already is.
+                group = self._request("GET", f"{path}/{neighbour}")["groupName"]
                 body = {
                     "groupName": group,
                     "name": name,

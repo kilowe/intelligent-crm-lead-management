@@ -198,7 +198,15 @@ def test_unique_properties_are_created_once(remote):
     crm = adapter(remote)
     assert set(crm.create_unique_properties().values()) == {"created"}
     assert set(crm.create_unique_properties().values()) == {"already there"}
-    assert all(p["hasUniqueValue"] for p in remote.properties.values())
+    assert remote.properties[("companies", "ilm_company_key")] == {
+        "groupName": "company_group",
+        "name": "ilm_company_key",
+        "label": "Lead app company key",
+        "hasUniqueValue": True,
+        "type": "string",
+        "fieldType": "text",
+    }
+    assert remote.properties[("deals", "ilm_lead_key")]["groupName"] == "deal_group"
     remote.properties[("deals", "ilm_lead_key")]["hasUniqueValue"] = False
     with pytest.raises(CRMError, match="not unique"):
         crm.create_unique_properties()

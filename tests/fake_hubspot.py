@@ -23,7 +23,10 @@ class FakeHubSpot:
         self.stages = list(STAGE_MAP.values())
         self.objects = {"companies": {}, "contacts": {}, "deals": {}}
         self.associations = set()
-        self.properties = {}
+        self.properties = {
+            ("companies", "domain"): {"name": "domain", "groupName": "company_group"},
+            ("deals", "dealname"): {"name": "dealname", "groupName": "deal_group"},
+        }
         self.calls: list[tuple[str, str, dict | None]] = []
         # (method, path fragment) -> responses to give instead of the normal one.
         # "lost" performs the write and then drops the connection.
