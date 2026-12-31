@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Lint, tests and mock demo
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - run: make env
+      - name: Tests (throwaway PostgreSQL, imitation HubSpot, no secrets)
+        run: make test
+      - run: make lint
+      - name: Demo on the running stack with the mock CRM
+        run: make demo
+      - name: Show service logs
+        if: failure()
+        run: make logs
