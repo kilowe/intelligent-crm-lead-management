@@ -1,0 +1,16 @@
+source,category,accepted_leads
+event,HOT,5
+event,WARM,7
+event,COLD,18
+newsletter,HOT,0
+newsletter,WARM,12
+newsletter,COLD,12
+referral,HOT,8
+referral,WARM,11
+referral,COLD,0
+webinar,HOT,8
+webinar,WARM,13
+webinar,COLD,22
+website,HOT,9
+website,WARM,9
+website,COLD,0

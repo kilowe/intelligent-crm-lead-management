@@ -1,0 +1,106 @@
+{
+  "crm": "mock (local database, no network: says nothing about HubSpot latency)",
+  "mock_fault_every": 25,
+  "concurrent_senders": 8,
+  "runs": [
+    {
+      "submissions": 200,
+      "as_annotated": 200,
+      "category_precision": {
+        "HOT": "34/34",
+        "WARM": "54/54",
+        "COLD": "57/57"
+      },
+      "duplicates_blocked": "20/20",
+      "replays_recognised": "15/15",
+      "crm_objects": {
+        "company": 55,
+        "contact": 125,
+        "deal": 80
+      },
+      "crm_objects_expected": {
+        "company": 55,
+        "contact": 125,
+        "deal": 80
+      },
+      "sync_rate": "130/130",
+      "failed_attempts": {
+        "rate_limit": 8,
+        "temporary": 16
+      },
+      "post_latency_ms": {
+        "p50": 275,
+        "p95": 422,
+        "max": 474
+      },
+      "seconds_sending": 6.6,
+      "seconds_until_queue_empty": 35.8
+    },
+    {
+      "submissions": 200,
+      "as_annotated": 200,
+      "category_precision": {
+        "HOT": "34/34",
+        "WARM": "54/54",
+        "COLD": "57/57"
+      },
+      "duplicates_blocked": "20/20",
+      "replays_recognised": "15/15",
+      "crm_objects": {
+        "contact": 125,
+        "company": 55,
+        "deal": 80
+      },
+      "crm_objects_expected": {
+        "company": 55,
+        "contact": 125,
+        "deal": 80
+      },
+      "sync_rate": "130/130",
+      "failed_attempts": {
+        "rate_limit": 8,
+        "temporary": 16
+      },
+      "post_latency_ms": {
+        "p50": 321,
+        "p95": 615,
+        "max": 883
+      },
+      "seconds_sending": 8.2,
+      "seconds_until_queue_empty": 32.4
+    },
+    {
+      "submissions": 200,
+      "as_annotated": 200,
+      "category_precision": {
+        "HOT": "34/34",
+        "WARM": "54/54",
+        "COLD": "57/57"
+      },
+      "duplicates_blocked": "20/20",
+      "replays_recognised": "15/15",
+      "crm_objects": {
+        "company": 55,
+        "contact": 125,
+        "deal": 80
+      },
+      "crm_objects_expected": {
+        "company": 55,
+        "contact": 125,
+        "deal": 80
+      },
+      "sync_rate": "130/130",
+      "failed_attempts": {
+        "rate_limit": 8,
+        "temporary": 16
+      },
+      "post_latency_ms": {
+        "p50": 450,
+        "p95": 760,
+        "max": 878
+      },
+      "seconds_sending": 11.6,
+      "seconds_until_queue_empty": 38.6
+    }
+  ]
+}

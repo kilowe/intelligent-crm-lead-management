@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lead pipeline report</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --page: #f5f5f4; --surface: #ffffff; --ink: #191919; --ink-2: #555555; --line: #dddddd;
+    --hot: #0f4a96; --warm: #2370cd; --cold: #84b9f3; --accent: #257de0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #101010; --surface: #191919; --ink: #efefef; --ink-2: #b0b0b0; --line: #383838;
+      --hot: #9dc8f7; --warm: #338ced; --cold: #1757ac; --accent: #338ced;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px 48px; background: var(--page); color: var(--ink); font: 17px/1.5 system-ui, sans-serif; }
+  main { max-width: 1160px; margin: auto; }
+  h1 { margin: 0; font-size: 30px; }
+  h2 { margin: 0; font-size: 20px; }
+  p { margin: 2px 0 14px; color: var(--ink-2); }
+  .tiles, .charts { display: grid; gap: 14px; margin-top: 14px; }
+  .tiles { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+  .charts { grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); align-items: start; }
+  .tile, section { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+  .tile span, .tile small { display: block; font-size: 16px; color: var(--ink-2); }
+  .tile strong { display: block; font-size: 32px; font-weight: 600; line-height: 1.3; }
+  .row { display: grid; grid-template-columns: 190px 1fr; align-items: center; gap: 10px; min-height: 34px; }
+  .track { display: flex; align-items: center; gap: 8px; padding-right: 44px; border-left: 1px solid var(--line); }
+  .track b { font-weight: 500; margin-right: -44px; }
+  .bar { display: flex; gap: 2px; height: 20px; flex: none; max-width: 100%; }
+  .bar i { flex-basis: 0; min-width: 3px; background: var(--accent); }
+  .bar i:last-child { border-radius: 0 4px 4px 0; }
+  .bar i:hover { filter: brightness(1.15); }
+  i.hot { background: var(--hot); } i.warm { background: var(--warm); } i.cold { background: var(--cold); }
+  .legend { display: flex; gap: 18px; margin-bottom: 6px; }
+  .legend i { display: inline-block; width: 13px; height: 13px; border-radius: 3px; margin-right: 6px; }
+  details { margin-top: 12px; } summary { cursor: pointer; color: var(--ink-2); }
+  table { border-collapse: collapse; margin-top: 8px; }
+  th, td { padding: 4px 14px 4px 0; text-align: right; border-bottom: 1px solid var(--line); font-weight: 400; }
+  tr > :first-child { text-align: left; }
+  @media (max-width: 520px) { .row { grid-template-columns: 130px 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Lead pipeline report</h1>
+  <p>Synthetic data only. CRM side: mock CRM on this machine. Generated 2026-12-31 14:58 UTC.</p>
+  <div class="tiles">
+<div class="tile"><span>Submissions received</span><strong>200</strong><small>every request, valid or not</small></div>
+<div class="tile"><span>Leads accepted</span><strong>134</strong><small>cleared for the CRM</small></div>
+<div class="tile"><span>Duplicates blocked</span><strong>20</strong><small>plus 15 exact resends</small></div>
+<div class="tile"><span>Sync rate</span><strong>100.0%</strong><small>134 synced, 0 failed</small></div>
+<div class="tile"><span>Median time to sync</span><strong>11.9 s</strong><small>mean 11.8 s</small></div>
+<div class="tile"><span>Simulated win rate</span><strong>50.0%</strong><small>fictional won / closed deals</small></div>
+  </div>
+  <div class="charts">
+<section><h2>Accepted leads by source</h2><p>Split by qualification.</p><div class="legend"><span><i class="hot"></i>HOT</span><span><i class="warm"></i>WARM</span><span><i class="cold"></i>COLD</span></div><div class="row"><span class="name">Event</span><span class="track"><span class="bar" style="width:69.8%"><i class="hot" style="flex-grow:5" title="Event, HOT: 5"></i><i class="warm" style="flex-grow:7" title="Event, WARM: 7"></i><i class="cold" style="flex-grow:18" title="Event, COLD: 18"></i></span><b>30</b></span></div>
+<div class="row"><span class="name">Newsletter</span><span class="track"><span class="bar" style="width:55.8%"><i class="warm" style="flex-grow:12" title="Newsletter, WARM: 12"></i><i class="cold" style="flex-grow:12" title="Newsletter, COLD: 12"></i></span><b>24</b></span></div>
+<div class="row"><span class="name">Referral</span><span class="track"><span class="bar" style="width:44.2%"><i class="hot" style="flex-grow:8" title="Referral, HOT: 8"></i><i class="warm" style="flex-grow:11" title="Referral, WARM: 11"></i></span><b>19</b></span></div>
+<div class="row"><span class="name">Webinar</span><span class="track"><span class="bar" style="width:100.0%"><i class="hot" style="flex-grow:8" title="Webinar, HOT: 8"></i><i class="warm" style="flex-grow:13" title="Webinar, WARM: 13"></i><i class="cold" style="flex-grow:22" title="Webinar, COLD: 22"></i></span><b>43</b></span></div>
+<div class="row"><span class="name">Website</span><span class="track"><span class="bar" style="width:41.9%"><i class="hot" style="flex-grow:9" title="Website, HOT: 9"></i><i class="warm" style="flex-grow:9" title="Website, WARM: 9"></i></span><b>18</b></span></div><details><summary>Show as table</summary><table><tr><td></td><th>HOT</th><th>WARM</th><th>COLD</th></tr><tr><th>Event</th><td>5</td><td>7</td><td>18</td></tr><tr><th>Newsletter</th><td>0</td><td>12</td><td>12</td></tr><tr><th>Referral</th><td>8</td><td>11</td><td>0</td></tr><tr><th>Webinar</th><td>8</td><td>13</td><td>22</td></tr><tr><th>Website</th><td>9</td><td>9</td><td>0</td></tr></table></details></section>
+<section><h2>Accepted leads by qualification</h2><p>HOT from 70 points, WARM from 40.</p><div class="row"><span class="name">HOT</span><span class="track"><span class="bar" style="width:57.7%"><i class="hot" style="flex-grow:30" title="HOT, HOT: 30"></i></span><b>30</b></span></div>
+<div class="row"><span class="name">WARM</span><span class="track"><span class="bar" style="width:100.0%"><i class="warm" style="flex-grow:52" title="WARM, WARM: 52"></i></span><b>52</b></span></div>
+<div class="row"><span class="name">COLD</span><span class="track"><span class="bar" style="width:100.0%"><i class="cold" style="flex-grow:52" title="COLD, COLD: 52"></i></span><b>52</b></span></div><details><summary>Show as table</summary><table><tr><td></td><th>HOT</th><th>WARM</th><th>COLD</th></tr><tr><th>HOT</th><td>30</td><td>0</td><td>0</td></tr><tr><th>WARM</th><td>0</td><td>52</td><td>0</td></tr><tr><th>COLD</th><td>0</td><td>0</td><td>52</td></tr></table></details></section>
+<section><h2>What happened to each submission</h2><p>One bar per outcome.</p><div class="row"><span class="name">Accepted</span><span class="track"><span class="bar" style="width:100.0%"><i class="count" style="flex-grow:130" title="Accepted, Count: 130"></i></span><b>130</b></span></div>
+<div class="row"><span class="name">Review</span><span class="track"><span class="bar" style="width:15.4%"><i class="count" style="flex-grow:20" title="Review, Count: 20"></i></span><b>20</b></span></div>
+<div class="row"><span class="name">Duplicate</span><span class="track"><span class="bar" style="width:15.4%"><i class="count" style="flex-grow:20" title="Duplicate, Count: 20"></i></span><b>20</b></span></div>
+<div class="row"><span class="name">Replay</span><span class="track"><span class="bar" style="width:11.5%"><i class="count" style="flex-grow:15" title="Replay, Count: 15"></i></span><b>15</b></span></div>
+<div class="row"><span class="name">Conflict</span><span class="track"><span class="bar" style="width:0.0%"></span><b>0</b></span></div>
+<div class="row"><span class="name">Invalid</span><span class="track"><span class="bar" style="width:11.5%"><i class="count" style="flex-grow:15" title="Invalid, Count: 15"></i></span><b>15</b></span></div><details><summary>Show as table</summary><table><tr><td></td><th>Count</th></tr><tr><th>Accepted</th><td>130</td></tr><tr><th>Review</th><td>20</td></tr><tr><th>Duplicate</th><td>20</td></tr><tr><th>Replay</th><td>15</td></tr><tr><th>Conflict</th><td>0</td></tr><tr><th>Invalid</th><td>15</td></tr></table></details></section>
+<section><h2>Why leads went to review</h2><p>A lead can have several reasons.</p><div class="row"><span class="name">Company name conflict</span><span class="track"><span class="bar" style="width:50.0%"><i class="count" style="flex-grow:3" title="Company name conflict, Count: 3"></i></span><b>3</b></span></div>
+<div class="row"><span class="name">Company unknown</span><span class="track"><span class="bar" style="width:83.3%"><i class="count" style="flex-grow:5" title="Company unknown, Count: 5"></i></span><b>5</b></span></div>
+<div class="row"><span class="name">Contact objection</span><span class="track"><span class="bar" style="width:50.0%"><i class="count" style="flex-grow:3" title="Contact objection, Count: 3"></i></span><b>3</b></span></div>
+<div class="row"><span class="name">Email company mismatch</span><span class="track"><span class="bar" style="width:100.0%"><i class="count" style="flex-grow:6" title="Email company mismatch, Count: 6"></i></span><b>6</b></span></div>
+<div class="row"><span class="name">Name implausible</span><span class="track"><span class="bar" style="width:50.0%"><i class="count" style="flex-grow:3" title="Name implausible, Count: 3"></i></span><b>3</b></span></div><details><summary>Show as table</summary><table><tr><td></td><th>Count</th></tr><tr><th>Company name conflict</th><td>3</td></tr><tr><th>Company unknown</th><td>5</td></tr><tr><th>Contact objection</th><td>3</td></tr><tr><th>Email company mismatch</th><td>6</td></tr><tr><th>Name implausible</th><td>3</td></tr></table></details></section>
+<section><h2>CRM jobs by state</h2><p>Review and cancelled jobs never reach the CRM.</p><div class="row"><span class="name">Pending</span><span class="track"><span class="bar" style="width:0.0%"></span><b>0</b></span></div>
+<div class="row"><span class="name">Synced</span><span class="track"><span class="bar" style="width:100.0%"><i class="count" style="flex-grow:134" title="Synced, Count: 134"></i></span><b>134</b></span></div>
+<div class="row"><span class="name">Retry</span><span class="track"><span class="bar" style="width:0.0%"></span><b>0</b></span></div>
+<div class="row"><span class="name">Failed</span><span class="track"><span class="bar" style="width:0.0%"></span><b>0</b></span></div>
+<div class="row"><span class="name">Review</span><span class="track"><span class="bar" style="width:10.4%"><i class="count" style="flex-grow:14" title="Review, Count: 14"></i></span><b>14</b></span></div>
+<div class="row"><span class="name">Cancelled</span><span class="track"><span class="bar" style="width:1.5%"><i class="count" style="flex-grow:2" title="Cancelled, Count: 2"></i></span><b>2</b></span></div><details><summary>Show as table</summary><table><tr><td></td><th>Count</th></tr><tr><th>Pending</th><td>0</td></tr><tr><th>Synced</th><td>134</td></tr><tr><th>Retry</th><td>0</td></tr><tr><th>Failed</th><td>0</td></tr><tr><th>Review</th><td>14</td></tr><tr><th>Cancelled</th><td>2</td></tr></table></details></section>
+<section><h2>Failed attempts by error</h2><p>Attempts, not leads: most succeed on a later try.</p><div class="row"><span class="name">Rate limit</span><span class="track"><span class="bar" style="width:52.6%"><i class="count" style="flex-grow:10" title="Rate limit, Count: 10"></i></span><b>10</b></span></div>
+<div class="row"><span class="name">Temporary</span><span class="track"><span class="bar" style="width:100.0%"><i class="count" style="flex-grow:19" title="Temporary, Count: 19"></i></span><b>19</b></span></div><details><summary>Show as table</summary><table><tr><td></td><th>Count</th></tr><tr><th>Rate limit</th><td>10</td></tr><tr><th>Temporary</th><td>19</td></tr></table></details></section>
+<section><h2>Deals by stage (simulated)</h2><p>Stage changes are scripted by the demo. They are not sales results.</p><div class="row"><span class="name">New</span><span class="track"><span class="bar" style="width:100.0%"><i class="count" style="flex-grow:34" title="New, Count: 34"></i></span><b>34</b></span></div>
+<div class="row"><span class="name">Demo scheduled</span><span class="track"><span class="bar" style="width:35.3%"><i class="count" style="flex-grow:12" title="Demo scheduled, Count: 12"></i></span><b>12</b></span></div>
+<div class="row"><span class="name">Proposal</span><span class="track"><span class="bar" style="width:35.3%"><i class="count" style="flex-grow:12" title="Proposal, Count: 12"></i></span><b>12</b></span></div>
+<div class="row"><span class="name">Won</span><span class="track"><span class="bar" style="width:35.3%"><i class="count" style="flex-grow:12" title="Won, Count: 12"></i></span><b>12</b></span></div>
+<div class="row"><span class="name">Lost</span><span class="track"><span class="bar" style="width:35.3%"><i class="count" style="flex-grow:12" title="Lost, Count: 12"></i></span><b>12</b></span></div><details><summary>Show as table</summary><table><tr><td></td><th>Count</th></tr><tr><th>New</th><td>34</td></tr><tr><th>Demo scheduled</th><td>12</td></tr><tr><th>Proposal</th><td>12</td></tr><tr><th>Won</th><td>12</td></tr><tr><th>Lost</th><td>12</td></tr></table></details></section>
+  </div>
+</main>
+</body>
+</html>
