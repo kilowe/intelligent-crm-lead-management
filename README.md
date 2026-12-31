@@ -40,6 +40,10 @@ flowchart LR
 | HubSpot with a real test account | Run for real on 31 December 2026: 20 companies, 20 contacts and 16 deals, no duplicates after three runs. [Details](docs/hubspot_test_run.md) |
 | Retries during a real HubSpot outage or rate limit | **Not seen.** HubSpot never failed during the test |
 
+The deals in the HubSpot test account after the runs, all fictional:
+
+![List of deals in HubSpot: company and product, deal stage, 19 deals in total](docs/images/hubspot-deals-1.png)
+
 ## Try it
 
 You need Docker with Compose and `make`, on Linux, macOS or WSL2. Developed on Ubuntu 26.04 under WSL2 on a laptop with 4 GB of RAM.

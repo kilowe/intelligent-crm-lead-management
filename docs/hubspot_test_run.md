@@ -65,6 +65,17 @@ PASSED
 
 The totals of the account include the smoke test and two sample contacts that HubSpot puts into every new account.
 
+## 4. What HubSpot shows
+
+The first and the last deals in the list. HubSpot counts 19: 16 from the batch and 3 from the smoke test.
+
+![First deals in the HubSpot list, 19 in total](images/hubspot-deals-1.png)
+
+![Last deals in the HubSpot list, including the smoke test](images/hubspot-deals-2.png)
+
+Two entries can look alike without being duplicates. "Smoke One" has two deals because two different people from that
+company wrote (`SMOKE-0001` and `SMOKE-0002`). The amount is empty because the application does not estimate one.
+
 ## What it answered
 
 - HubSpot accepted `example.com` addresses and stored the subdomains as sent.
