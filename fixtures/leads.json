@@ -1,0 +1,4913 @@
+[
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0001",
+   "submitted_at": "2026-11-02T08:37:00+00:00",
+   "first_name": "Bruno",
+   "last_name": "García",
+   "email": "contact1@indigoloom.example.com",
+   "company_name": "Indigoloom",
+   "company_domain": "indigoloom.example.com",
+   "country": "BE",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 587,
+   "source": "webinar",
+   "message": "We want to migrate this quarter.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0002",
+   "submitted_at": "2026-11-02T09:14:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "Haddad",
+   "email": "contact2@indigoworks.example.com",
+   "company_name": "Indigoworks",
+   "company_domain": "indigoworks.example.com",
+   "country": "DE",
+   "requested_demo": false,
+   "product_interest": "analytics",
+   "team_size": 887,
+   "source": "website",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0003",
+   "submitted_at": "2026-11-02T09:51:00+00:00",
+   "first_name": "Lena",
+   "last_name": "Jansen",
+   "email": "contact3@alderloom.example.com",
+   "company_name": "Alderloom",
+   "company_domain": "alderloom.example.com",
+   "country": "PL",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": 10,
+   "source": "event",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0004",
+   "submitted_at": "2026-11-02T10:28:00+00:00",
+   "first_name": "Kofi",
+   "last_name": " Haddad  ",
+   "email": "  CONTACT4@EMBERFORGE.EXAMPLE.COM ",
+   "company_name": "Emberforge",
+   "company_domain": "WWW.emberforge.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "automation",
+   "team_size": 623,
+   "source": "referral",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0005",
+   "submitted_at": "2026-11-02T11:05:00+00:00",
+   "first_name": "Inès",
+   "last_name": "Ivanova",
+   "email": "contact5@indigoforge.example.com",
+   "company_name": "Indigoforge",
+   "company_domain": "indigoforge.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": null,
+   "source": "webinar",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0006",
+   "submitted_at": "2026-11-02T11:42:00+00:00",
+   "first_name": "Aiko",
+   "last_name": "Abara",
+   "email": "contact6@alderbridge.example.com",
+   "company_name": "Alderbridge",
+   "company_domain": "alderbridge.example.com",
+   "country": "NL",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 872,
+   "source": "event",
+   "message": "We want to migrate this quarter.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0007",
+   "submitted_at": "2026-11-02T12:19:00+00:00",
+   "first_name": "Dario",
+   "last_name": "Eriksen",
+   "email": "contact7@fjordbridge.example.com",
+   "company_name": "Fjordbridge",
+   "company_domain": "fjordbridge.example.com",
+   "country": "BE",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": 28,
+   "source": "newsletter",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0008",
+   "submitted_at": "2026-11-02T12:56:00+00:00",
+   "first_name": "Elif",
+   "last_name": "Fischer",
+   "email": "contact8@granitepoint.example.com",
+   "company_name": "Granitepoint",
+   "company_domain": "granitepoint.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": 29,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0009",
+   "submitted_at": "2026-11-02T13:33:00+00:00",
+   "first_name": "Goran",
+   "last_name": "Haddad",
+   "email": "contact9@fjordpoint.example.com",
+   "company_name": "Fjordpoint",
+   "company_domain": "fjordpoint.example.com",
+   "country": "FR",
+   "requested_demo": false,
+   "product_interest": "automation",
+   "team_size": 429,
+   "source": "website",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0010",
+   "submitted_at": "2026-11-02T14:10:00+00:00",
+   "first_name": "Lena",
+   "last_name": "García",
+   "email": "contact10@alderpoint.example.com",
+   "company_name": "Alderpoint",
+   "company_domain": "alderpoint.example.com",
+   "country": "NL",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": null,
+   "source": "event",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0011",
+   "submitted_at": "2026-11-02T14:47:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "Ivanova",
+   "email": "contact11@harborworks.example.com",
+   "company_name": "Harborworks",
+   "company_domain": "harborworks.example.com",
+   "country": "FR",
+   "requested_demo": true,
+   "product_interest": "analytics",
+   "team_size": 303,
+   "source": "website",
+   "message": "Can we start a trial?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0012",
+   "submitted_at": "2026-11-02T15:24:00+00:00",
+   "first_name": "Aiko",
+   "last_name": "Ivanova",
+   "email": "contact12@emberbridge.example.com",
+   "company_name": "Emberbridge",
+   "company_domain": "emberbridge.example.com",
+   "country": "IT",
+   "requested_demo": false,
+   "product_interest": "automation",
+   "team_size": 208,
+   "source": "website",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0013",
+   "submitted_at": "2026-11-02T16:01:00+00:00",
+   "first_name": "Kofi",
+   "last_name": "Jansen",
+   "email": "contact13@deltapoint.example.com",
+   "company_name": "Deltapoint",
+   "company_domain": "deltapoint.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0014",
+   "submitted_at": "2026-11-02T16:38:00+00:00",
+   "first_name": "Jonas",
+   "last_name": " Ivanova  ",
+   "email": "  CONTACT14@DELTALOOM.EXAMPLE.COM ",
+   "company_name": "Deltaloom",
+   "company_domain": "WWW.deltaloom.example.com",
+   "country": "IT",
+   "requested_demo": true,
+   "product_interest": "integrations",
+   "team_size": 9,
+   "source": "newsletter",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0015",
+   "submitted_at": "2026-11-02T17:15:00+00:00",
+   "first_name": "Inès",
+   "last_name": "García",
+   "email": "contact15@indigopoint.example.com",
+   "company_name": "Indigopoint",
+   "company_domain": "indigopoint.example.com",
+   "country": "PL",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "webinar",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0016",
+   "submitted_at": "2026-11-02T17:52:00+00:00",
+   "first_name": "Bruno",
+   "last_name": "García",
+   "email": "contact16@emberworks.example.com",
+   "company_name": "Emberworks",
+   "company_domain": "emberworks.example.com",
+   "country": "FR",
+   "requested_demo": true,
+   "product_interest": "analytics",
+   "team_size": 405,
+   "source": "webinar",
+   "message": "What is the pricing for our team?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0017",
+   "submitted_at": "2026-11-02T18:29:00+00:00",
+   "first_name": "Aiko",
+   "last_name": "Ivanova",
+   "email": "contact17@birchbridge.example.com",
+   "company_name": "Birchbridge",
+   "company_domain": "birchbridge.example.com",
+   "country": "BE",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": 29,
+   "source": "event",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0018",
+   "submitted_at": "2026-11-02T19:06:00+00:00",
+   "first_name": "Hanna",
+   "last_name": "Haddad",
+   "email": "contact18@harborfield.example.com",
+   "company_name": "Harborfield",
+   "company_domain": "harborfield.example.com",
+   "country": "NL",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "webinar",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0019",
+   "submitted_at": "2026-11-02T19:43:00+00:00",
+   "first_name": "Hanna",
+   "last_name": "Jansen",
+   "email": "contact19@cobaltforge.example.com",
+   "company_name": "Cobaltforge",
+   "company_domain": "cobaltforge.example.com",
+   "country": "ES",
+   "requested_demo": false,
+   "product_interest": "analytics",
+   "team_size": 610,
+   "source": "referral",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0020",
+   "submitted_at": "2026-11-02T20:20:00+00:00",
+   "first_name": "Dario",
+   "last_name": "Costa",
+   "email": "contact20@deltabridge.example.com",
+   "company_name": "Deltabridge",
+   "company_domain": "deltabridge.example.com",
+   "country": "DE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "webinar",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0021",
+   "submitted_at": "2026-11-02T20:57:00+00:00",
+   "first_name": "Chloé",
+   "last_name": "Ivanova",
+   "email": "contact21@birchpoint.example.com",
+   "company_name": "Birchpoint",
+   "company_domain": "birchpoint.example.com",
+   "country": "ES",
+   "requested_demo": true,
+   "product_interest": "analytics",
+   "team_size": 214,
+   "source": "referral",
+   "message": "We want to migrate this quarter.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0022",
+   "submitted_at": "2026-11-02T21:34:00+00:00",
+   "first_name": "Elif",
+   "last_name": "García",
+   "email": "contact22@alderfield.example.com",
+   "company_name": "Alderfield",
+   "company_domain": "alderfield.example.com",
+   "country": "PL",
+   "requested_demo": false,
+   "product_interest": "automation",
+   "team_size": 362,
+   "source": "website",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0023",
+   "submitted_at": "2026-11-02T22:11:00+00:00",
+   "first_name": "Chloé",
+   "last_name": "Eriksen",
+   "email": "contact23@juniperfield.example.com",
+   "company_name": "Juniperfield",
+   "company_domain": "juniperfield.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": 27,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0024",
+   "submitted_at": "2026-11-02T22:48:00+00:00",
+   "first_name": "Farah",
+   "last_name": " Ivanova  ",
+   "email": "  CONTACT24@COBALTPOINT.EXAMPLE.COM ",
+   "company_name": "Cobaltpoint",
+   "company_domain": "WWW.cobaltpoint.example.com",
+   "country": "BE",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": 7,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0025",
+   "submitted_at": "2026-11-02T23:25:00+00:00",
+   "first_name": "Aiko",
+   "last_name": "Bianchi",
+   "email": "contact25@deltaforge.example.com",
+   "company_name": "Deltaforge",
+   "company_domain": "deltaforge.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": null,
+   "source": "event",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0026",
+   "submitted_at": "2026-11-03T00:02:00+00:00",
+   "first_name": "Chloé",
+   "last_name": "Fischer",
+   "email": "contact26@fjordworks.example.com",
+   "company_name": "Fjordworks",
+   "company_domain": "fjordworks.example.com",
+   "country": "ES",
+   "requested_demo": true,
+   "product_interest": "analytics",
+   "team_size": 685,
+   "source": "webinar",
+   "message": "Can we start a trial?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0027",
+   "submitted_at": "2026-11-03T00:39:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "Dubois",
+   "email": "contact27@emberloom.example.com",
+   "company_name": "Emberloom",
+   "company_domain": "emberloom.example.com",
+   "country": "IT",
+   "requested_demo": false,
+   "product_interest": "analytics",
+   "team_size": 153,
+   "source": "referral",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0028",
+   "submitted_at": "2026-11-03T01:16:00+00:00",
+   "first_name": "Goran",
+   "last_name": "Costa",
+   "email": "contact28@harborforge.example.com",
+   "company_name": "Harborforge",
+   "company_domain": "harborforge.example.com",
+   "country": "FR",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": 49,
+   "source": "newsletter",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0029",
+   "submitted_at": "2026-11-03T01:53:00+00:00",
+   "first_name": "Kofi",
+   "last_name": "Bianchi",
+   "email": "contact29@birchforge.example.com",
+   "company_name": "Birchforge",
+   "company_domain": "birchforge.example.com",
+   "country": "SE",
+   "requested_demo": true,
+   "product_interest": "integrations",
+   "team_size": 19,
+   "source": "event",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0030",
+   "submitted_at": "2026-11-03T02:30:00+00:00",
+   "first_name": "Elif",
+   "last_name": "Eriksen",
+   "email": "contact30@birchfield.example.com",
+   "company_name": "Birchfield",
+   "company_domain": "birchfield.example.com",
+   "country": "FR",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": 27,
+   "source": "webinar",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0031",
+   "submitted_at": "2026-11-03T03:07:00+00:00",
+   "first_name": "Aiko",
+   "last_name": "Bianchi",
+   "email": "contact31@cobaltworks.example.com",
+   "company_name": "Cobaltworks",
+   "company_domain": "cobaltworks.example.com",
+   "country": "ES",
+   "requested_demo": true,
+   "product_interest": "analytics",
+   "team_size": 367,
+   "source": "website",
+   "message": "What is the pricing for our team?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0032",
+   "submitted_at": "2026-11-03T03:44:00+00:00",
+   "first_name": "Kofi",
+   "last_name": "Ivanova",
+   "email": "contact32@cobaltloom.example.com",
+   "company_name": "Cobaltloom",
+   "company_domain": "cobaltloom.example.com",
+   "country": "SE",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": 39,
+   "source": "newsletter",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0033",
+   "submitted_at": "2026-11-03T04:21:00+00:00",
+   "first_name": "Goran",
+   "last_name": "Fischer",
+   "email": "contact33@juniperpoint.example.com",
+   "company_name": "Juniperpoint",
+   "company_domain": "juniperpoint.example.com",
+   "country": "ES",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": null,
+   "source": "newsletter",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0034",
+   "submitted_at": "2026-11-03T04:58:00+00:00",
+   "first_name": "Inès",
+   "last_name": " Eriksen  ",
+   "email": "  CONTACT34@HARBORBRIDGE.EXAMPLE.COM ",
+   "company_name": "Harborbridge",
+   "company_domain": "WWW.harborbridge.example.com",
+   "country": "PL",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": 4,
+   "source": "newsletter",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0035",
+   "submitted_at": "2026-11-03T05:35:00+00:00",
+   "first_name": "Aiko",
+   "last_name": "Eriksen",
+   "email": "contact35@juniperloom.example.com",
+   "company_name": "Juniperloom",
+   "company_domain": "juniperloom.example.com",
+   "country": "SE",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": null,
+   "source": "webinar",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0036",
+   "submitted_at": "2026-11-03T06:12:00+00:00",
+   "first_name": "Farah",
+   "last_name": "Jansen",
+   "email": "contact36@harborloom.example.com",
+   "company_name": "Harborloom",
+   "company_domain": "harborloom.example.com",
+   "country": "DE",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 252,
+   "source": "website",
+   "message": "Can we start a trial?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0037",
+   "submitted_at": "2026-11-03T06:49:00+00:00",
+   "first_name": "Bruno",
+   "last_name": "Costa",
+   "email": "contact37@juniperworks.example.com",
+   "company_name": "Juniperworks",
+   "company_domain": "juniperworks.example.com",
+   "country": "FR",
+   "requested_demo": true,
+   "product_interest": "integrations",
+   "team_size": 34,
+   "source": "event",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0038",
+   "submitted_at": "2026-11-03T07:26:00+00:00",
+   "first_name": "Aiko",
+   "last_name": "García",
+   "email": "contact38@deltaworks.example.com",
+   "company_name": "Deltaworks",
+   "company_domain": "deltaworks.example.com",
+   "country": "NL",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": 27,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0039",
+   "submitted_at": "2026-11-03T08:03:00+00:00",
+   "first_name": "Goran",
+   "last_name": "Dubois",
+   "email": "contact39@juniperforge.example.com",
+   "company_name": "Juniperforge",
+   "company_domain": "juniperforge.example.com",
+   "country": "NL",
+   "requested_demo": true,
+   "product_interest": "integrations",
+   "team_size": 43,
+   "source": "newsletter",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0040",
+   "submitted_at": "2026-11-03T08:40:00+00:00",
+   "first_name": "Elif",
+   "last_name": "Costa",
+   "email": "contact40@alderforge.example.com",
+   "company_name": "Alderforge",
+   "company_domain": "alderforge.example.com",
+   "country": "ES",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": 2,
+   "source": "newsletter",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0041",
+   "submitted_at": "2026-11-03T09:17:00+00:00",
+   "first_name": "Goran",
+   "last_name": "Eriksen",
+   "email": "contact41@indigobridge.example.com",
+   "company_name": "Indigobridge",
+   "company_domain": "indigobridge.example.com",
+   "country": "SE",
+   "requested_demo": true,
+   "product_interest": "analytics",
+   "team_size": 691,
+   "source": "website",
+   "message": "What is the pricing for our team?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0042",
+   "submitted_at": "2026-11-03T09:54:00+00:00",
+   "first_name": "Inès",
+   "last_name": "Abara",
+   "email": "contact42@alderworks.example.com",
+   "company_name": "Alderworks",
+   "company_domain": "alderworks.example.com",
+   "country": "IT",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": 4,
+   "source": "newsletter",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0043",
+   "submitted_at": "2026-11-03T10:31:00+00:00",
+   "first_name": "Kofi",
+   "last_name": "Dubois",
+   "email": "contact43@cobaltbridge.example.com",
+   "company_name": "Cobaltbridge",
+   "company_domain": "cobaltbridge.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "newsletter",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0044",
+   "submitted_at": "2026-11-03T11:08:00+00:00",
+   "first_name": "Lena",
+   "last_name": " Fischer  ",
+   "email": "  CONTACT44@EMBERPOINT.EXAMPLE.COM ",
+   "company_name": "Emberpoint",
+   "company_domain": "WWW.emberpoint.example.com",
+   "country": "ES",
+   "requested_demo": false,
+   "product_interest": "automation",
+   "team_size": 401,
+   "source": "website",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0045",
+   "submitted_at": "2026-11-03T11:45:00+00:00",
+   "first_name": "Farah",
+   "last_name": "Haddad",
+   "email": "contact45@graniteloom.example.com",
+   "company_name": "Graniteloom",
+   "company_domain": "graniteloom.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": 44,
+   "source": "event",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0046",
+   "submitted_at": "2026-11-03T12:22:00+00:00",
+   "first_name": "Kofi",
+   "last_name": "García",
+   "email": "contact46@fjordloom.example.com",
+   "company_name": "Fjordloom",
+   "company_domain": "fjordloom.example.com",
+   "country": "NL",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 55,
+   "source": "webinar",
+   "message": "Can we start a trial?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0047",
+   "submitted_at": "2026-11-03T12:59:00+00:00",
+   "first_name": "Lena",
+   "last_name": "García",
+   "email": "contact47@harborpoint.example.com",
+   "company_name": "Harborpoint",
+   "company_domain": "harborpoint.example.com",
+   "country": "DE",
+   "requested_demo": false,
+   "product_interest": "analytics",
+   "team_size": 356,
+   "source": "referral",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0048",
+   "submitted_at": "2026-11-03T13:36:00+00:00",
+   "first_name": "Chloé",
+   "last_name": "Bianchi",
+   "email": "contact48@indigofield.example.com",
+   "company_name": "Indigofield",
+   "company_domain": "indigofield.example.com",
+   "country": "DE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": 45,
+   "source": "newsletter",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0049",
+   "submitted_at": "2026-11-03T14:13:00+00:00",
+   "first_name": "Goran",
+   "last_name": "García",
+   "email": "contact49@graniteworks.example.com",
+   "company_name": "Graniteworks",
+   "company_domain": "graniteworks.example.com",
+   "country": "NL",
+   "requested_demo": false,
+   "product_interest": "analytics",
+   "team_size": 137,
+   "source": "website",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0050",
+   "submitted_at": "2026-11-03T14:50:00+00:00",
+   "first_name": "Farah",
+   "last_name": "Ivanova",
+   "email": "contact50@emberfield.example.com",
+   "company_name": "Emberfield",
+   "company_domain": "emberfield.example.com",
+   "country": "IT",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": null,
+   "source": "event",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0051",
+   "submitted_at": "2026-11-03T15:27:00+00:00",
+   "first_name": "Elif",
+   "last_name": "Ivanova",
+   "email": "contact51@fjordforge.example.com",
+   "company_name": "Fjordforge",
+   "company_domain": "fjordforge.example.com",
+   "country": "IT",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 187,
+   "source": "event",
+   "message": "What is the pricing for our team?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0052",
+   "submitted_at": "2026-11-03T16:04:00+00:00",
+   "first_name": "Lena",
+   "last_name": "Abara",
+   "email": "contact52@granitebridge.example.com",
+   "company_name": "Granitebridge",
+   "company_domain": "granitebridge.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "automation",
+   "team_size": 881,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0053",
+   "submitted_at": "2026-11-03T16:41:00+00:00",
+   "first_name": "Lena",
+   "last_name": "Ivanova",
+   "email": "contact53@granitefield.example.com",
+   "company_name": "Granitefield",
+   "company_domain": "granitefield.example.com",
+   "country": "DE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "event",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0054",
+   "submitted_at": "2026-11-03T17:18:00+00:00",
+   "first_name": "Bruno",
+   "last_name": " Ivanova  ",
+   "email": "  CONTACT54@COBALTFIELD.EXAMPLE.COM ",
+   "company_name": "Cobaltfield",
+   "company_domain": "WWW.cobaltfield.example.com",
+   "country": "DE",
+   "requested_demo": false,
+   "product_interest": "analytics",
+   "team_size": 426,
+   "source": "referral",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0055",
+   "submitted_at": "2026-11-03T17:55:00+00:00",
+   "first_name": "Inès",
+   "last_name": "Costa",
+   "email": "contact55@birchworks.example.com",
+   "company_name": "Birchworks",
+   "company_domain": "birchworks.example.com",
+   "country": "ES",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": 7,
+   "source": "webinar",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0056",
+   "submitted_at": "2026-11-03T18:32:00+00:00",
+   "first_name": "Lena",
+   "last_name": "Bianchi",
+   "email": "contact56@indigoloom.example.com",
+   "company_name": "Indigoloom",
+   "company_domain": "indigoloom.example.com",
+   "country": "PL",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 681,
+   "source": "webinar",
+   "message": "Can we start a trial?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0057",
+   "submitted_at": "2026-11-03T19:09:00+00:00",
+   "first_name": "Bruno",
+   "last_name": "Fischer",
+   "email": "contact57@indigoworks.example.com",
+   "company_name": "Indigoworks",
+   "company_domain": "indigoworks.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "analytics",
+   "team_size": 618,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0058",
+   "submitted_at": "2026-11-03T19:46:00+00:00",
+   "first_name": "Farah",
+   "last_name": "Haddad",
+   "email": "contact58@alderloom.example.com",
+   "company_name": "Alderloom",
+   "company_domain": "alderloom.example.com",
+   "country": "SE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "webinar",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0059",
+   "submitted_at": "2026-11-03T20:23:00+00:00",
+   "first_name": "Elif",
+   "last_name": "Dubois",
+   "email": "contact59@emberforge.example.com",
+   "company_name": "Emberforge",
+   "company_domain": "emberforge.example.com",
+   "country": "NL",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": 21,
+   "source": "newsletter",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0060",
+   "submitted_at": "2026-11-03T21:00:00+00:00",
+   "first_name": "Goran",
+   "last_name": "Fischer",
+   "email": "contact60@indigoforge.example.com",
+   "company_name": "Indigoforge",
+   "company_domain": "indigoforge.example.com",
+   "country": "NL",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "newsletter",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0061",
+   "submitted_at": "2026-11-03T21:37:00+00:00",
+   "first_name": "Farah",
+   "last_name": "García",
+   "email": "contact61@alderbridge.example.com",
+   "company_name": "Alderbridge",
+   "company_domain": "alderbridge.example.com",
+   "country": "PL",
+   "requested_demo": true,
+   "product_interest": "analytics",
+   "team_size": 208,
+   "source": "event",
+   "message": "Can we start a trial?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0062",
+   "submitted_at": "2026-11-03T22:14:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "Costa",
+   "email": "contact62@fjordbridge.example.com",
+   "company_name": "Fjordbridge",
+   "company_domain": "fjordbridge.example.com",
+   "country": "PL",
+   "requested_demo": true,
+   "product_interest": "integrations",
+   "team_size": 21,
+   "source": "event",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0063",
+   "submitted_at": "2026-11-03T22:51:00+00:00",
+   "first_name": "Elif",
+   "last_name": "Costa",
+   "email": "contact63@granitepoint.example.com",
+   "company_name": "Granitepoint",
+   "company_domain": "granitepoint.example.com",
+   "country": "IT",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "newsletter",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0064",
+   "submitted_at": "2026-11-03T23:28:00+00:00",
+   "first_name": "Elif",
+   "last_name": " Eriksen  ",
+   "email": "  CONTACT64@FJORDPOINT.EXAMPLE.COM ",
+   "company_name": "Fjordpoint",
+   "company_domain": "WWW.fjordpoint.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "automation",
+   "team_size": 72,
+   "source": "webinar",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0065",
+   "submitted_at": "2026-11-04T00:05:00+00:00",
+   "first_name": "Kofi",
+   "last_name": "García",
+   "email": "contact65@alderpoint.example.com",
+   "company_name": "Alderpoint",
+   "company_domain": "alderpoint.example.com",
+   "country": "SE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": 44,
+   "source": "newsletter",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0066",
+   "submitted_at": "2026-11-04T00:42:00+00:00",
+   "first_name": "Goran",
+   "last_name": "Fischer",
+   "email": "contact66@harborworks.example.com",
+   "company_name": "Harborworks",
+   "company_domain": "harborworks.example.com",
+   "country": "SE",
+   "requested_demo": true,
+   "product_interest": "analytics",
+   "team_size": 459,
+   "source": "referral",
+   "message": "What is the pricing for our team?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0067",
+   "submitted_at": "2026-11-04T01:19:00+00:00",
+   "first_name": "Elif",
+   "last_name": "Ivanova",
+   "email": "contact67@emberbridge.example.com",
+   "company_name": "Emberbridge",
+   "company_domain": "emberbridge.example.com",
+   "country": "IT",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": 31,
+   "source": "event",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0068",
+   "submitted_at": "2026-11-04T01:56:00+00:00",
+   "first_name": "Aiko",
+   "last_name": "Abara",
+   "email": "contact68@deltapoint.example.com",
+   "company_name": "Deltapoint",
+   "company_domain": "deltapoint.example.com",
+   "country": "ES",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": 43,
+   "source": "webinar",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0069",
+   "submitted_at": "2026-11-04T02:33:00+00:00",
+   "first_name": "Dario",
+   "last_name": "Haddad",
+   "email": "contact69@deltaloom.example.com",
+   "company_name": "Deltaloom",
+   "company_domain": "deltaloom.example.com",
+   "country": "IT",
+   "requested_demo": false,
+   "product_interest": "automation",
+   "team_size": 130,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0070",
+   "submitted_at": "2026-11-04T03:10:00+00:00",
+   "first_name": "Inès",
+   "last_name": "Abara",
+   "email": "contact70@indigopoint.example.com",
+   "company_name": "Indigopoint",
+   "company_domain": "indigopoint.example.com",
+   "country": "FR",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0071",
+   "submitted_at": "2026-11-04T03:47:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "Costa",
+   "email": "contact71@emberworks.example.com",
+   "company_name": "Emberworks",
+   "company_domain": "emberworks.example.com",
+   "country": "IT",
+   "requested_demo": true,
+   "product_interest": "analytics",
+   "team_size": 631,
+   "source": "event",
+   "message": "Can we start a trial?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0072",
+   "submitted_at": "2026-11-04T04:24:00+00:00",
+   "first_name": "Inès",
+   "last_name": "Jansen",
+   "email": "contact72@birchbridge.example.com",
+   "company_name": "Birchbridge",
+   "company_domain": "birchbridge.example.com",
+   "country": "NL",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": 27,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0073",
+   "submitted_at": "2026-11-04T05:01:00+00:00",
+   "first_name": "Inès",
+   "last_name": "Ivanova",
+   "email": "contact73@harborfield.example.com",
+   "company_name": "Harborfield",
+   "company_domain": "harborfield.example.com",
+   "country": "ES",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": 43,
+   "source": "webinar",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0074",
+   "submitted_at": "2026-11-04T05:38:00+00:00",
+   "first_name": "Farah",
+   "last_name": " Jansen  ",
+   "email": "  CONTACT74@COBALTFORGE.EXAMPLE.COM ",
+   "company_name": "Cobaltforge",
+   "company_domain": "WWW.cobaltforge.example.com",
+   "country": "BE",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": 17,
+   "source": "webinar",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0075",
+   "submitted_at": "2026-11-04T06:15:00+00:00",
+   "first_name": "Chloé",
+   "last_name": "Abara",
+   "email": "contact75@deltabridge.example.com",
+   "company_name": "Deltabridge",
+   "company_domain": "deltabridge.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": 17,
+   "source": "event",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0076",
+   "submitted_at": "2026-11-04T06:52:00+00:00",
+   "first_name": "Elif",
+   "last_name": "Ivanova",
+   "email": "contact76@birchpoint.example.com",
+   "company_name": "Birchpoint",
+   "company_domain": "birchpoint.example.com",
+   "country": "PL",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 273,
+   "source": "website",
+   "message": "We want to migrate this quarter.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0077",
+   "submitted_at": "2026-11-04T07:29:00+00:00",
+   "first_name": "Bruno",
+   "last_name": "Ivanova",
+   "email": "contact77@alderfield.example.com",
+   "company_name": "Alderfield",
+   "company_domain": "alderfield.example.com",
+   "country": "IT",
+   "requested_demo": false,
+   "product_interest": "analytics",
+   "team_size": 571,
+   "source": "webinar",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0078",
+   "submitted_at": "2026-11-04T08:06:00+00:00",
+   "first_name": "Hanna",
+   "last_name": "Fischer",
+   "email": "contact78@juniperfield.example.com",
+   "company_name": "Juniperfield",
+   "company_domain": "juniperfield.example.com",
+   "country": "SE",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": null,
+   "source": "newsletter",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0079",
+   "submitted_at": "2026-11-04T08:43:00+00:00",
+   "first_name": "Elif",
+   "last_name": "Ivanova",
+   "email": "contact79@cobaltpoint.example.com",
+   "company_name": "Cobaltpoint",
+   "company_domain": "cobaltpoint.example.com",
+   "country": "PL",
+   "requested_demo": false,
+   "product_interest": "analytics",
+   "team_size": 79,
+   "source": "referral",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0080",
+   "submitted_at": "2026-11-04T09:20:00+00:00",
+   "first_name": "Dario",
+   "last_name": "García",
+   "email": "contact80@deltaforge.example.com",
+   "company_name": "Deltaforge",
+   "company_domain": "deltaforge.example.com",
+   "country": "NL",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": 18,
+   "source": "event",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0081",
+   "submitted_at": "2026-11-04T09:57:00+00:00",
+   "first_name": "Farah",
+   "last_name": "García",
+   "email": "contact81@fjordworks.example.com",
+   "company_name": "Fjordworks",
+   "company_domain": "fjordworks.example.com",
+   "country": "ES",
+   "requested_demo": true,
+   "product_interest": "analytics",
+   "team_size": 671,
+   "source": "referral",
+   "message": "Can we start a trial?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0082",
+   "submitted_at": "2026-11-04T10:34:00+00:00",
+   "first_name": "Chloé",
+   "last_name": "Costa",
+   "email": "contact82@emberloom.example.com",
+   "company_name": "Emberloom",
+   "company_domain": "emberloom.example.com",
+   "country": "DE",
+   "requested_demo": false,
+   "product_interest": "analytics",
+   "team_size": 337,
+   "source": "referral",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0083",
+   "submitted_at": "2026-11-04T11:11:00+00:00",
+   "first_name": "Chloé",
+   "last_name": "Eriksen",
+   "email": "contact83@harborforge.example.com",
+   "company_name": "Harborforge",
+   "company_domain": "harborforge.example.com",
+   "country": "SE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "event",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0084",
+   "submitted_at": "2026-11-04T11:48:00+00:00",
+   "first_name": "Chloé",
+   "last_name": " Costa  ",
+   "email": "  CONTACT84@BIRCHFORGE.EXAMPLE.COM ",
+   "company_name": "Birchforge",
+   "company_domain": "WWW.birchforge.example.com",
+   "country": "PL",
+   "requested_demo": false,
+   "product_interest": "automation",
+   "team_size": 609,
+   "source": "website",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0085",
+   "submitted_at": "2026-11-04T12:25:00+00:00",
+   "first_name": "Dario",
+   "last_name": "Ivanova",
+   "email": "contact85@birchfield.example.com",
+   "company_name": "Birchfield",
+   "company_domain": "birchfield.example.com",
+   "country": "SE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": 30,
+   "source": "event",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0086",
+   "submitted_at": "2026-11-04T13:02:00+00:00",
+   "first_name": "Chloé",
+   "last_name": "Ivanova",
+   "email": "contact86@cobaltworks.example.com",
+   "company_name": "Cobaltworks",
+   "company_domain": "cobaltworks.example.com",
+   "country": "DE",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 57,
+   "source": "website",
+   "message": "What is the pricing for our team?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0087",
+   "submitted_at": "2026-11-04T13:39:00+00:00",
+   "first_name": "Farah",
+   "last_name": "Jansen",
+   "email": "contact87@cobaltloom.example.com",
+   "company_name": "Cobaltloom",
+   "company_domain": "cobaltloom.example.com",
+   "country": "IT",
+   "requested_demo": true,
+   "product_interest": "integrations",
+   "team_size": 11,
+   "source": "newsletter",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0088",
+   "submitted_at": "2026-11-04T14:16:00+00:00",
+   "first_name": "Bruno",
+   "last_name": "García",
+   "email": "contact88@juniperpoint.example.com",
+   "company_name": "Juniperpoint",
+   "company_domain": "juniperpoint.example.com",
+   "country": "PL",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "event",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0089",
+   "submitted_at": "2026-11-04T14:53:00+00:00",
+   "first_name": "Dario",
+   "last_name": "Fischer",
+   "email": "contact89@harborbridge.example.com",
+   "company_name": "Harborbridge",
+   "company_domain": "harborbridge.example.com",
+   "country": "NL",
+   "requested_demo": false,
+   "product_interest": "automation",
+   "team_size": 788,
+   "source": "referral",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0090",
+   "submitted_at": "2026-11-04T15:30:00+00:00",
+   "first_name": "Farah",
+   "last_name": "Dubois",
+   "email": "contact90@juniperloom.example.com",
+   "company_name": "Juniperloom",
+   "company_domain": "juniperloom.example.com",
+   "country": "IT",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": 36,
+   "source": "event",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0091",
+   "submitted_at": "2026-11-04T16:07:00+00:00",
+   "first_name": "Lena",
+   "last_name": "Dubois",
+   "email": "contact91@harborloom.example.com",
+   "company_name": "Harborloom",
+   "company_domain": "harborloom.example.com",
+   "country": "FR",
+   "requested_demo": true,
+   "product_interest": "analytics",
+   "team_size": 412,
+   "source": "referral",
+   "message": "What is the pricing for our team?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0092",
+   "submitted_at": "2026-11-04T16:44:00+00:00",
+   "first_name": "Chloé",
+   "last_name": "Dubois",
+   "email": "contact92@juniperworks.example.com",
+   "company_name": "Juniperworks",
+   "company_domain": "juniperworks.example.com",
+   "country": "PL",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": 2,
+   "source": "newsletter",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0093",
+   "submitted_at": "2026-11-04T17:21:00+00:00",
+   "first_name": "Kofi",
+   "last_name": "Eriksen",
+   "email": "contact93@deltaworks.example.com",
+   "company_name": "Deltaworks",
+   "company_domain": "deltaworks.example.com",
+   "country": "IT",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": null,
+   "source": "webinar",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0094",
+   "submitted_at": "2026-11-04T17:58:00+00:00",
+   "first_name": "Elif",
+   "last_name": " Fischer  ",
+   "email": "  CONTACT94@JUNIPERFORGE.EXAMPLE.COM ",
+   "company_name": "Juniperforge",
+   "company_domain": "WWW.juniperforge.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "analytics",
+   "team_size": 862,
+   "source": "website",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0095",
+   "submitted_at": "2026-11-04T18:35:00+00:00",
+   "first_name": "Farah",
+   "last_name": "Haddad",
+   "email": "contact95@alderforge.example.com",
+   "company_name": "Alderforge",
+   "company_domain": "alderforge.example.com",
+   "country": "PL",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": 45,
+   "source": "webinar",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0096",
+   "submitted_at": "2026-11-04T19:12:00+00:00",
+   "first_name": "Hanna",
+   "last_name": "Haddad",
+   "email": "contact96@indigobridge.example.com",
+   "company_name": "Indigobridge",
+   "company_domain": "indigobridge.example.com",
+   "country": "SE",
+   "requested_demo": true,
+   "product_interest": "analytics",
+   "team_size": 883,
+   "source": "webinar",
+   "message": "We want to migrate this quarter.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0097",
+   "submitted_at": "2026-11-04T19:49:00+00:00",
+   "first_name": "Aiko",
+   "last_name": "Bianchi",
+   "email": "contact97@alderworks.example.com",
+   "company_name": "Alderworks",
+   "company_domain": "alderworks.example.com",
+   "country": "DE",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": 37,
+   "source": "webinar",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0098",
+   "submitted_at": "2026-11-04T20:26:00+00:00",
+   "first_name": "Kofi",
+   "last_name": "Jansen",
+   "email": "contact98@cobaltbridge.example.com",
+   "company_name": "Cobaltbridge",
+   "company_domain": "cobaltbridge.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": null,
+   "source": "event",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0099",
+   "submitted_at": "2026-11-04T21:03:00+00:00",
+   "first_name": "Chloé",
+   "last_name": "Abara",
+   "email": "contact99@emberpoint.example.com",
+   "company_name": "Emberpoint",
+   "company_domain": "emberpoint.example.com",
+   "country": "FR",
+   "requested_demo": true,
+   "product_interest": "integrations",
+   "team_size": 35,
+   "source": "event",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0100",
+   "submitted_at": "2026-11-04T21:40:00+00:00",
+   "first_name": "Aiko",
+   "last_name": "Bianchi",
+   "email": "contact100@graniteloom.example.com",
+   "company_name": "Graniteloom",
+   "company_domain": "graniteloom.example.com",
+   "country": "FR",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": null,
+   "source": "webinar",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0101",
+   "submitted_at": "2026-11-04T22:17:00+00:00",
+   "first_name": "Dario",
+   "last_name": "Fischer",
+   "email": "contact101@fjordloom.example.com",
+   "company_name": "Fjordloom",
+   "company_domain": "fjordloom.example.com",
+   "country": "BE",
+   "requested_demo": true,
+   "product_interest": "analytics",
+   "team_size": 459,
+   "source": "referral",
+   "message": "Can we start a trial?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0102",
+   "submitted_at": "2026-11-04T22:54:00+00:00",
+   "first_name": "Farah",
+   "last_name": "García",
+   "email": "contact102@harborpoint.example.com",
+   "company_name": "Harborpoint",
+   "company_domain": "harborpoint.example.com",
+   "country": "DE",
+   "requested_demo": true,
+   "product_interest": "integrations",
+   "team_size": 29,
+   "source": "webinar",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0103",
+   "submitted_at": "2026-11-04T23:31:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "Haddad",
+   "email": "contact103@indigofield.example.com",
+   "company_name": "Indigofield",
+   "company_domain": "indigofield.example.com",
+   "country": "PL",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": null,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0104",
+   "submitted_at": "2026-11-05T00:08:00+00:00",
+   "first_name": "Goran",
+   "last_name": " Abara  ",
+   "email": "  CONTACT104@GRANITEWORKS.EXAMPLE.COM ",
+   "company_name": "Graniteworks",
+   "company_domain": "WWW.graniteworks.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "automation",
+   "team_size": 296,
+   "source": "webinar",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0105",
+   "submitted_at": "2026-11-05T00:45:00+00:00",
+   "first_name": "Elif",
+   "last_name": "García",
+   "email": "contact105@emberfield.example.com",
+   "company_name": "Emberfield",
+   "company_domain": "emberfield.example.com",
+   "country": "DE",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": null,
+   "source": "newsletter",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0106",
+   "submitted_at": "2026-11-05T01:22:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "Fischer",
+   "email": "contact106@fjordforge.example.com",
+   "company_name": "Fjordforge",
+   "company_domain": "fjordforge.example.com",
+   "country": "ES",
+   "requested_demo": true,
+   "product_interest": "analytics",
+   "team_size": 617,
+   "source": "referral",
+   "message": "We want to migrate this quarter.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0107",
+   "submitted_at": "2026-11-05T01:59:00+00:00",
+   "first_name": "Goran",
+   "last_name": "Bianchi",
+   "email": "contact107@granitebridge.example.com",
+   "company_name": "Granitebridge",
+   "company_domain": "granitebridge.example.com",
+   "country": "FR",
+   "requested_demo": false,
+   "product_interest": "automation",
+   "team_size": 460,
+   "source": "website",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0108",
+   "submitted_at": "2026-11-05T02:36:00+00:00",
+   "first_name": "Dario",
+   "last_name": "Abara",
+   "email": "contact108@granitefield.example.com",
+   "company_name": "Granitefield",
+   "company_domain": "granitefield.example.com",
+   "country": "IT",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": 34,
+   "source": "webinar",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0109",
+   "submitted_at": "2026-11-05T03:13:00+00:00",
+   "first_name": "Elif",
+   "last_name": "Costa",
+   "email": "contact109@cobaltfield.example.com",
+   "company_name": "Cobaltfield",
+   "company_domain": "cobaltfield.example.com",
+   "country": "DE",
+   "requested_demo": true,
+   "product_interest": "integrations",
+   "team_size": 29,
+   "source": "newsletter",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0110",
+   "submitted_at": "2026-11-05T03:50:00+00:00",
+   "first_name": "Farah",
+   "last_name": "Haddad",
+   "email": "contact110@birchworks.example.com",
+   "company_name": "Birchworks",
+   "company_domain": "birchworks.example.com",
+   "country": "DE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": 42,
+   "source": "event",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0111",
+   "submitted_at": "2026-11-05T04:27:00+00:00",
+   "first_name": "Bruno",
+   "last_name": "Costa",
+   "email": "contact111@indigoloom.example.com",
+   "company_name": "Indigoloom",
+   "company_domain": "indigoloom.example.com",
+   "country": "FR",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 259,
+   "source": "website",
+   "message": "We want to migrate this quarter.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0112",
+   "submitted_at": "2026-11-05T05:04:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "Abara",
+   "email": "contact112@indigoworks.example.com",
+   "company_name": "Indigoworks",
+   "company_domain": "indigoworks.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "analytics",
+   "team_size": 767,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0113",
+   "submitted_at": "2026-11-05T05:41:00+00:00",
+   "first_name": "Inès",
+   "last_name": "Ivanova",
+   "email": "contact113@alderloom.example.com",
+   "company_name": "Alderloom",
+   "company_domain": "alderloom.example.com",
+   "country": "ES",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": 4,
+   "source": "event",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0114",
+   "submitted_at": "2026-11-05T06:18:00+00:00",
+   "first_name": "Hanna",
+   "last_name": " Bianchi  ",
+   "email": "  CONTACT114@EMBERFORGE.EXAMPLE.COM ",
+   "company_name": "Emberforge",
+   "company_domain": "WWW.emberforge.example.com",
+   "country": "ES",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": 25,
+   "source": "newsletter",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0115",
+   "submitted_at": "2026-11-05T06:55:00+00:00",
+   "first_name": "Hanna",
+   "last_name": "Jansen",
+   "email": "contact115@indigoforge.example.com",
+   "company_name": "Indigoforge",
+   "company_domain": "indigoforge.example.com",
+   "country": "NL",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "newsletter",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0116",
+   "submitted_at": "2026-11-05T07:32:00+00:00",
+   "first_name": "Inès",
+   "last_name": "Fischer",
+   "email": "contact116@alderbridge.example.com",
+   "company_name": "Alderbridge",
+   "company_domain": "alderbridge.example.com",
+   "country": "PL",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 711,
+   "source": "referral",
+   "message": "We want to migrate this quarter.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0117",
+   "submitted_at": "2026-11-05T08:09:00+00:00",
+   "first_name": "Bruno",
+   "last_name": "Abara",
+   "email": "contact117@fjordbridge.example.com",
+   "company_name": "Fjordbridge",
+   "company_domain": "fjordbridge.example.com",
+   "country": "SE",
+   "requested_demo": true,
+   "product_interest": "integrations",
+   "team_size": 37,
+   "source": "newsletter",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0118",
+   "submitted_at": "2026-11-05T08:46:00+00:00",
+   "first_name": "Hanna",
+   "last_name": "Costa",
+   "email": "contact118@granitepoint.example.com",
+   "company_name": "Granitepoint",
+   "company_domain": "granitepoint.example.com",
+   "country": "SE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "event",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0119",
+   "submitted_at": "2026-11-05T09:23:00+00:00",
+   "first_name": "Goran",
+   "last_name": "Bianchi",
+   "email": "contact119@fjordpoint.example.com",
+   "company_name": "Fjordpoint",
+   "company_domain": "fjordpoint.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "automation",
+   "team_size": 574,
+   "source": "referral",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0120",
+   "submitted_at": "2026-11-05T10:00:00+00:00",
+   "first_name": "Lena",
+   "last_name": "Jansen",
+   "email": "contact120@alderpoint.example.com",
+   "company_name": "Alderpoint",
+   "company_domain": "alderpoint.example.com",
+   "country": "DE",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": null,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0121",
+   "submitted_at": "2026-11-05T10:37:00+00:00",
+   "first_name": "Elif",
+   "last_name": "Jansen",
+   "email": "contact121@harborworks.example.com",
+   "company_name": "Harborworks",
+   "company_domain": "harborworks.example.com",
+   "country": "NL",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 814,
+   "source": "website",
+   "message": "What is the pricing for our team?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0122",
+   "submitted_at": "2026-11-05T11:14:00+00:00",
+   "first_name": "Farah",
+   "last_name": "Costa",
+   "email": "contact122@emberbridge.example.com",
+   "company_name": "Emberbridge",
+   "company_domain": "emberbridge.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "analytics",
+   "team_size": 730,
+   "source": "referral",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0123",
+   "submitted_at": "2026-11-05T11:51:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "Ivanova",
+   "email": "contact123@deltapoint.example.com",
+   "company_name": "Deltapoint",
+   "company_domain": "deltapoint.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "event",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM"
+  },
+  "payload": {
+   "lead_id": "L-0124",
+   "submitted_at": "2026-11-05T12:28:00+00:00",
+   "first_name": "Chloé",
+   "last_name": " García  ",
+   "email": "  CONTACT124@DELTALOOM.EXAMPLE.COM ",
+   "company_name": "Deltaloom",
+   "company_domain": "WWW.deltaloom.example.com",
+   "country": "IT",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": 10,
+   "source": "event",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "clean",
+  "wave": 1,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD"
+  },
+  "payload": {
+   "lead_id": "L-0125",
+   "submitted_at": "2026-11-05T13:05:00+00:00",
+   "first_name": "Hanna",
+   "last_name": "Jansen",
+   "email": "contact125@indigopoint.example.com",
+   "company_name": "Indigopoint",
+   "company_domain": "indigopoint.example.com",
+   "country": "FR",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": 15,
+   "source": "webinar",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "second product",
+  "wave": 2,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0126",
+   "submitted_at": "2026-11-02T08:37:00+00:00",
+   "first_name": "Bruno",
+   "last_name": "García",
+   "email": "contact1@indigoloom.example.com",
+   "company_name": "Indigoloom",
+   "company_domain": "indigoloom.example.com",
+   "country": "BE",
+   "requested_demo": true,
+   "product_interest": "analytics",
+   "team_size": 587,
+   "source": "webinar",
+   "message": "We want to migrate this quarter.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "second product",
+  "wave": 2,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0127",
+   "submitted_at": "2026-11-02T11:42:00+00:00",
+   "first_name": "Aiko",
+   "last_name": "Abara",
+   "email": "contact6@alderbridge.example.com",
+   "company_name": "Alderbridge",
+   "company_domain": "alderbridge.example.com",
+   "country": "NL",
+   "requested_demo": true,
+   "product_interest": "analytics",
+   "team_size": 872,
+   "source": "event",
+   "message": "We want to migrate this quarter.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "second product",
+  "wave": 2,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0128",
+   "submitted_at": "2026-11-02T14:47:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "Ivanova",
+   "email": "contact11@harborworks.example.com",
+   "company_name": "Harborworks",
+   "company_domain": "harborworks.example.com",
+   "country": "FR",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 303,
+   "source": "website",
+   "message": "Can we start a trial?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "second product",
+  "wave": 2,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0129",
+   "submitted_at": "2026-11-02T17:52:00+00:00",
+   "first_name": "Bruno",
+   "last_name": "García",
+   "email": "contact16@emberworks.example.com",
+   "company_name": "Emberworks",
+   "company_domain": "emberworks.example.com",
+   "country": "FR",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 405,
+   "source": "webinar",
+   "message": "What is the pricing for our team?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "second product",
+  "wave": 2,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT"
+  },
+  "payload": {
+   "lead_id": "L-0130",
+   "submitted_at": "2026-11-02T20:57:00+00:00",
+   "first_name": "Chloé",
+   "last_name": "Ivanova",
+   "email": "contact21@birchpoint.example.com",
+   "company_name": "Birchpoint",
+   "company_domain": "birchpoint.example.com",
+   "country": "ES",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 214,
+   "source": "referral",
+   "message": "We want to migrate this quarter.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "mail domain differs from company",
+  "wave": 1,
+  "expected": {
+   "outcome": "review",
+   "review_codes": [
+    "EMAIL_COMPANY_MISMATCH"
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0131",
+   "submitted_at": "2026-11-05T16:47:00+00:00",
+   "first_name": "Elif",
+   "last_name": "Haddad",
+   "email": "contact131@agency-juniperbridge.example.com",
+   "company_name": "Juniperbridge",
+   "company_domain": "juniperbridge.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "automation",
+   "team_size": 306,
+   "source": "referral",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "mail domain differs from company",
+  "wave": 1,
+  "expected": {
+   "outcome": "review",
+   "review_codes": [
+    "EMAIL_COMPANY_MISMATCH"
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0132",
+   "submitted_at": "2026-11-05T17:24:00+00:00",
+   "first_name": "Elif",
+   "last_name": "Fischer",
+   "email": "contact132@agency-fjordfield.example.com",
+   "company_name": "Fjordfield",
+   "company_domain": "fjordfield.example.com",
+   "country": "NL",
+   "requested_demo": true,
+   "product_interest": "integrations",
+   "team_size": 14,
+   "source": "webinar",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "mail domain differs from company",
+  "wave": 1,
+  "expected": {
+   "outcome": "review",
+   "review_codes": [
+    "EMAIL_COMPANY_MISMATCH"
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0133",
+   "submitted_at": "2026-11-05T18:01:00+00:00",
+   "first_name": "Goran",
+   "last_name": "Dubois",
+   "email": "contact133@agency-deltafield.example.com",
+   "company_name": "Deltafield",
+   "company_domain": "deltafield.example.com",
+   "country": "SE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "mail domain differs from company",
+  "wave": 1,
+  "expected": {
+   "outcome": "review",
+   "review_codes": [
+    "EMAIL_COMPANY_MISMATCH"
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0134",
+   "submitted_at": "2026-11-05T18:38:00+00:00",
+   "first_name": "Farah",
+   "last_name": "Ivanova",
+   "email": "contact134@agency-birchloom.example.com",
+   "company_name": "Birchloom",
+   "company_domain": "birchloom.example.com",
+   "country": "PL",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": 40,
+   "source": "newsletter",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "mail domain differs from company",
+  "wave": 1,
+  "expected": {
+   "outcome": "review",
+   "review_codes": [
+    "EMAIL_COMPANY_MISMATCH"
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0135",
+   "submitted_at": "2026-11-05T19:15:00+00:00",
+   "first_name": "Elif",
+   "last_name": "Fischer",
+   "email": "contact135@agency-graniteforge.example.com",
+   "company_name": "Graniteforge",
+   "company_domain": "graniteforge.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": 12,
+   "source": "event",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "mail domain differs from company",
+  "wave": 1,
+  "expected": {
+   "outcome": "review",
+   "review_codes": [
+    "EMAIL_COMPANY_MISMATCH"
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0136",
+   "submitted_at": "2026-11-05T19:52:00+00:00",
+   "first_name": "Chloé",
+   "last_name": "García",
+   "email": "contact136@agency-juniperbridge.example.com",
+   "company_name": "Juniperbridge",
+   "company_domain": "juniperbridge.example.com",
+   "country": "NL",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": 41,
+   "source": "event",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "private mailbox, no company",
+  "wave": 1,
+  "expected": {
+   "outcome": "review",
+   "review_codes": [
+    "COMPANY_UNKNOWN"
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0137",
+   "submitted_at": "2026-11-05T20:29:00+00:00",
+   "first_name": "Elif",
+   "last_name": "Abara",
+   "email": "contact137@mail.example.net",
+   "company_name": null,
+   "company_domain": null,
+   "country": "SE",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": null,
+   "source": "newsletter",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "private mailbox, no company",
+  "wave": 1,
+  "expected": {
+   "outcome": "review",
+   "review_codes": [
+    "COMPANY_UNKNOWN"
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0138",
+   "submitted_at": "2026-11-05T21:06:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "Ivanova",
+   "email": "contact138@mail.example.net",
+   "company_name": null,
+   "company_domain": null,
+   "country": "SE",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": 49,
+   "source": "newsletter",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "private mailbox, no company",
+  "wave": 1,
+  "expected": {
+   "outcome": "review",
+   "review_codes": [
+    "COMPANY_UNKNOWN"
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0139",
+   "submitted_at": "2026-11-05T21:43:00+00:00",
+   "first_name": "Goran",
+   "last_name": "Ivanova",
+   "email": "contact139@mail.example.net",
+   "company_name": null,
+   "company_domain": null,
+   "country": "PL",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 687,
+   "source": "webinar",
+   "message": "What is the pricing for our team?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "private mailbox, no company",
+  "wave": 1,
+  "expected": {
+   "outcome": "review",
+   "review_codes": [
+    "COMPANY_UNKNOWN"
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0140",
+   "submitted_at": "2026-11-05T22:20:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "García",
+   "email": "contact140@mail.example.net",
+   "company_name": null,
+   "company_domain": null,
+   "country": "SE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "event",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "private mailbox, no company",
+  "wave": 1,
+  "expected": {
+   "outcome": "review",
+   "review_codes": [
+    "COMPANY_UNKNOWN"
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0141",
+   "submitted_at": "2026-11-05T22:57:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "García",
+   "email": "contact141@mail.example.net",
+   "company_name": null,
+   "company_domain": null,
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "analytics",
+   "team_size": 495,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "placeholder name",
+  "wave": 1,
+  "expected": {
+   "outcome": "review",
+   "review_codes": [
+    "NAME_IMPLAUSIBLE"
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0142",
+   "submitted_at": "2026-11-05T23:34:00+00:00",
+   "first_name": "Aiko",
+   "last_name": "Test",
+   "email": "contact142@fjordfield.example.com",
+   "company_name": "Fjordfield",
+   "company_domain": "fjordfield.example.com",
+   "country": "FR",
+   "requested_demo": false,
+   "product_interest": "analytics",
+   "team_size": 272,
+   "source": "referral",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "placeholder name",
+  "wave": 1,
+  "expected": {
+   "outcome": "review",
+   "review_codes": [
+    "NAME_IMPLAUSIBLE"
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0143",
+   "submitted_at": "2026-11-06T00:11:00+00:00",
+   "first_name": "Farah",
+   "last_name": "x",
+   "email": "contact143@deltafield.example.com",
+   "company_name": "Deltafield",
+   "company_domain": "deltafield.example.com",
+   "country": "FR",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": 16,
+   "source": "webinar",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "placeholder name",
+  "wave": 1,
+  "expected": {
+   "outcome": "review",
+   "review_codes": [
+    "NAME_IMPLAUSIBLE"
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0144",
+   "submitted_at": "2026-11-06T00:48:00+00:00",
+   "first_name": "Farah",
+   "last_name": "Test",
+   "email": "contact144@birchloom.example.com",
+   "company_name": "Birchloom",
+   "company_domain": "birchloom.example.com",
+   "country": "BE",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 151,
+   "source": "website",
+   "message": "What is the pricing for our team?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "objects to contact",
+  "wave": 1,
+  "expected": {
+   "outcome": "review",
+   "review_codes": [
+    "CONTACT_OBJECTION"
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0145",
+   "submitted_at": "2026-11-06T01:25:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "Costa",
+   "email": "contact145@graniteforge.example.com",
+   "company_name": "Graniteforge",
+   "company_domain": "graniteforge.example.com",
+   "country": "FR",
+   "requested_demo": true,
+   "product_interest": "integrations",
+   "team_size": 10,
+   "source": "event",
+   "message": "Please unsubscribe me, do not contact me again.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "objects to contact",
+  "wave": 1,
+  "expected": {
+   "outcome": "review",
+   "review_codes": [
+    "CONTACT_OBJECTION"
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0146",
+   "submitted_at": "2026-11-06T02:02:00+00:00",
+   "first_name": "Inès",
+   "last_name": "García",
+   "email": "contact146@juniperbridge.example.com",
+   "company_name": "Juniperbridge",
+   "company_domain": "juniperbridge.example.com",
+   "country": "NL",
+   "requested_demo": true,
+   "product_interest": "analytics",
+   "team_size": 71,
+   "source": "event",
+   "message": "Please unsubscribe me, do not contact me again.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "objects to contact",
+  "wave": 1,
+  "expected": {
+   "outcome": "review",
+   "review_codes": [
+    "CONTACT_OBJECTION"
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0147",
+   "submitted_at": "2026-11-06T02:39:00+00:00",
+   "first_name": "Hanna",
+   "last_name": "Haddad",
+   "email": "contact147@fjordfield.example.com",
+   "company_name": "Fjordfield",
+   "company_domain": "fjordfield.example.com",
+   "country": "DE",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 536,
+   "source": "webinar",
+   "message": "Please unsubscribe me, do not contact me again.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "other company name on a known domain",
+  "wave": 2,
+  "expected": {
+   "outcome": "review",
+   "review_codes": [
+    "COMPANY_NAME_CONFLICT"
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0148",
+   "submitted_at": "2026-11-06T03:16:00+00:00",
+   "first_name": "Aiko",
+   "last_name": "García",
+   "email": "contact148@emberforge.example.com",
+   "company_name": "Unrelated Holding",
+   "company_domain": "emberforge.example.com",
+   "country": "NL",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 705,
+   "source": "website",
+   "message": "We want to migrate this quarter.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "other company name on a known domain",
+  "wave": 2,
+  "expected": {
+   "outcome": "review",
+   "review_codes": [
+    "COMPANY_NAME_CONFLICT"
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0149",
+   "submitted_at": "2026-11-06T03:53:00+00:00",
+   "first_name": "Inès",
+   "last_name": "Ivanova",
+   "email": "contact149@indigoforge.example.com",
+   "company_name": "Unrelated Holding",
+   "company_domain": "indigoforge.example.com",
+   "country": "ES",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": 7,
+   "source": "event",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "other company name on a known domain",
+  "wave": 2,
+  "expected": {
+   "outcome": "review",
+   "review_codes": [
+    "COMPANY_NAME_CONFLICT"
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0150",
+   "submitted_at": "2026-11-06T04:30:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "Jansen",
+   "email": "contact150@indigoloom.example.com",
+   "company_name": "Unrelated Holding",
+   "company_domain": "indigoloom.example.com",
+   "country": "IT",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 844,
+   "source": "event",
+   "message": "What is the pricing for our team?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "no email",
+  "wave": 1,
+  "expected": {
+   "outcome": "invalid",
+   "errors": [
+    {
+     "field": "email",
+     "code": "REQUIRED"
+    }
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0151",
+   "submitted_at": "2026-11-06T05:07:00+00:00",
+   "first_name": "Lena",
+   "last_name": "Dubois",
+   "email": null,
+   "company_name": "Indigoloom",
+   "company_domain": "indigoloom.example.com",
+   "country": "SE",
+   "requested_demo": false,
+   "product_interest": "analytics",
+   "team_size": 470,
+   "source": "webinar",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "malformed email",
+  "wave": 1,
+  "expected": {
+   "outcome": "invalid",
+   "errors": [
+    {
+     "field": "email",
+     "code": "BAD_FORMAT"
+    }
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0152",
+   "submitted_at": "2026-11-06T05:44:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "Jansen",
+   "email": "contact.example.com",
+   "company_name": "Indigoloom",
+   "company_domain": "indigoloom.example.com",
+   "country": "IT",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": 15,
+   "source": "newsletter",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "real-world domain",
+  "wave": 1,
+  "expected": {
+   "outcome": "invalid",
+   "errors": [
+    {
+     "field": "email",
+     "code": "DOMAIN_NOT_RESERVED"
+    }
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0153",
+   "submitted_at": "2026-11-06T06:21:00+00:00",
+   "first_name": "Inès",
+   "last_name": "García",
+   "email": "someone@not-reserved.io",
+   "company_name": "Indigoloom",
+   "company_domain": "indigoloom.example.com",
+   "country": "IT",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": 34,
+   "source": "event",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "no consent",
+  "wave": 1,
+  "expected": {
+   "outcome": "invalid",
+   "errors": [
+    {
+     "field": "consent_to_processing",
+     "code": "CONSENT_MISSING"
+    }
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0154",
+   "submitted_at": "2026-11-06T06:58:00+00:00",
+   "first_name": "Goran",
+   "last_name": "Eriksen",
+   "email": "contact154@indigoloom.example.com",
+   "company_name": "Indigoloom",
+   "company_domain": "indigoloom.example.com",
+   "country": "ES",
+   "requested_demo": false,
+   "product_interest": "automation",
+   "team_size": 216,
+   "source": "referral",
+   "message": "Our reports take too long.",
+   "consent_to_processing": false
+  }
+ },
+ {
+  "case": "blank last name",
+  "wave": 1,
+  "expected": {
+   "outcome": "invalid",
+   "errors": [
+    {
+     "field": "last_name",
+     "code": "REQUIRED"
+    }
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0155",
+   "submitted_at": "2026-11-06T07:35:00+00:00",
+   "first_name": "Elif",
+   "last_name": "   ",
+   "email": "contact155@indigoloom.example.com",
+   "company_name": "Indigoloom",
+   "company_domain": "indigoloom.example.com",
+   "country": "FR",
+   "requested_demo": false,
+   "product_interest": "analytics",
+   "team_size": 51,
+   "source": "website",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "unknown product",
+  "wave": 1,
+  "expected": {
+   "outcome": "invalid",
+   "errors": [
+    {
+     "field": "product_interest",
+     "code": "NOT_ALLOWED"
+    }
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0156",
+   "submitted_at": "2026-11-06T08:12:00+00:00",
+   "first_name": "Lena",
+   "last_name": "Fischer",
+   "email": "contact156@indigoloom.example.com",
+   "company_name": "Indigoloom",
+   "company_domain": "indigoloom.example.com",
+   "country": "FR",
+   "requested_demo": false,
+   "product_interest": "blockchain",
+   "team_size": 712,
+   "source": "referral",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "unknown source",
+  "wave": 1,
+  "expected": {
+   "outcome": "invalid",
+   "errors": [
+    {
+     "field": "source",
+     "code": "NOT_ALLOWED"
+    }
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0157",
+   "submitted_at": "2026-11-06T08:49:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "García",
+   "email": "contact157@indigoloom.example.com",
+   "company_name": "Indigoloom",
+   "company_domain": "indigoloom.example.com",
+   "country": "FR",
+   "requested_demo": false,
+   "product_interest": "automation",
+   "team_size": 823,
+   "source": "cold-call",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "team of zero",
+  "wave": 1,
+  "expected": {
+   "outcome": "invalid",
+   "errors": [
+    {
+     "field": "team_size",
+     "code": "OUT_OF_RANGE"
+    }
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0158",
+   "submitted_at": "2026-11-06T09:26:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "Fischer",
+   "email": "contact158@indigoloom.example.com",
+   "company_name": "Indigoloom",
+   "company_domain": "indigoloom.example.com",
+   "country": "PL",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": 0,
+   "source": "newsletter",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "team as words",
+  "wave": 1,
+  "expected": {
+   "outcome": "invalid",
+   "errors": [
+    {
+     "field": "team_size",
+     "code": "BAD_TYPE"
+    }
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0159",
+   "submitted_at": "2026-11-06T10:03:00+00:00",
+   "first_name": "Elif",
+   "last_name": "Haddad",
+   "email": "contact159@indigoloom.example.com",
+   "company_name": "Indigoloom",
+   "company_domain": "indigoloom.example.com",
+   "country": "DE",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": "a few",
+   "source": "newsletter",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "country name",
+  "wave": 1,
+  "expected": {
+   "outcome": "invalid",
+   "errors": [
+    {
+     "field": "country",
+     "code": "BAD_FORMAT"
+    }
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0160",
+   "submitted_at": "2026-11-06T10:40:00+00:00",
+   "first_name": "Lena",
+   "last_name": "Eriksen",
+   "email": "contact160@indigoloom.example.com",
+   "company_name": "Indigoloom",
+   "company_domain": "indigoloom.example.com",
+   "country": "Germany",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": 28,
+   "source": "event",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "date in the future",
+  "wave": 1,
+  "expected": {
+   "outcome": "invalid",
+   "errors": [
+    {
+     "field": "submitted_at",
+     "code": "DATE_IN_FUTURE"
+    }
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0161",
+   "submitted_at": "2999-01-01T00:00:00+00:00",
+   "first_name": "Elif",
+   "last_name": "Eriksen",
+   "email": "contact161@indigoloom.example.com",
+   "company_name": "Indigoloom",
+   "company_domain": "indigoloom.example.com",
+   "country": "DE",
+   "requested_demo": true,
+   "product_interest": "integrations",
+   "team_size": 5,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "date without offset",
+  "wave": 1,
+  "expected": {
+   "outcome": "invalid",
+   "errors": [
+    {
+     "field": "submitted_at",
+     "code": "TIMEZONE_MISSING"
+    }
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0162",
+   "submitted_at": "2026-11-02T08:00:00",
+   "first_name": "Aiko",
+   "last_name": "Fischer",
+   "email": "contact162@indigoloom.example.com",
+   "company_name": "Indigoloom",
+   "company_domain": "indigoloom.example.com",
+   "country": "BE",
+   "requested_demo": true,
+   "product_interest": "integrations",
+   "team_size": 19,
+   "source": "webinar",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "message too long",
+  "wave": 1,
+  "expected": {
+   "outcome": "invalid",
+   "errors": [
+    {
+     "field": "message",
+     "code": "TOO_LONG"
+    }
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0163",
+   "submitted_at": "2026-11-06T12:31:00+00:00",
+   "first_name": "Goran",
+   "last_name": "Dubois",
+   "email": "contact163@indigoloom.example.com",
+   "company_name": "Indigoloom",
+   "company_domain": "indigoloom.example.com",
+   "country": "FR",
+   "requested_demo": false,
+   "product_interest": "analytics",
+   "team_size": 157,
+   "source": "website",
+   "message": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "unexpected field",
+  "wave": 1,
+  "expected": {
+   "outcome": "invalid",
+   "errors": [
+    {
+     "field": "body",
+     "code": "UNKNOWN_FIELD"
+    }
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0164",
+   "submitted_at": "2026-11-06T13:08:00+00:00",
+   "first_name": "Aiko",
+   "last_name": "Costa",
+   "email": "contact164@indigoloom.example.com",
+   "company_name": "Indigoloom",
+   "company_domain": "indigoloom.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "analytics",
+   "team_size": 824,
+   "source": "referral",
+   "message": null,
+   "consent_to_processing": true,
+   "phone": "none"
+  }
+ },
+ {
+  "case": "demo flag as text",
+  "wave": 1,
+  "expected": {
+   "outcome": "invalid",
+   "errors": [
+    {
+     "field": "requested_demo",
+     "code": "BAD_TYPE"
+    }
+   ]
+  },
+  "payload": {
+   "lead_id": "L-0165",
+   "submitted_at": "2026-11-06T13:45:00+00:00",
+   "first_name": "Farah",
+   "last_name": "Ivanova",
+   "email": "contact165@indigoloom.example.com",
+   "company_name": "Indigoloom",
+   "company_domain": "indigoloom.example.com",
+   "country": "BE",
+   "requested_demo": "yes",
+   "product_interest": "integrations",
+   "team_size": 27,
+   "source": "event",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "same person, same product",
+  "wave": 3,
+  "expected": {
+   "outcome": "duplicate"
+  },
+  "payload": {
+   "lead_id": "L-0166",
+   "submitted_at": "2026-11-04T02:33:00+00:00",
+   "first_name": "Dario",
+   "last_name": "Haddad",
+   "email": "contact69@deltaloom.example.com",
+   "company_name": "Deltaloom",
+   "company_domain": "deltaloom.example.com",
+   "country": "IT",
+   "requested_demo": false,
+   "product_interest": "automation",
+   "team_size": 130,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "same person, same product",
+  "wave": 3,
+  "expected": {
+   "outcome": "duplicate"
+  },
+  "payload": {
+   "lead_id": "L-0167",
+   "submitted_at": "2026-11-03T10:31:00+00:00",
+   "first_name": "Kofi",
+   "last_name": "Dubois",
+   "email": "contact43@cobaltbridge.example.com",
+   "company_name": "Cobaltbridge",
+   "company_domain": "cobaltbridge.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "newsletter",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "same person, same product",
+  "wave": 3,
+  "expected": {
+   "outcome": "duplicate"
+  },
+  "payload": {
+   "lead_id": "L-0168",
+   "submitted_at": "2026-11-04T22:54:00+00:00",
+   "first_name": "Farah",
+   "last_name": "García",
+   "email": "contact102@harborpoint.example.com",
+   "company_name": "Harborpoint",
+   "company_domain": "harborpoint.example.com",
+   "country": "DE",
+   "requested_demo": true,
+   "product_interest": "integrations",
+   "team_size": 29,
+   "source": "webinar",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "same person, same product",
+  "wave": 3,
+  "expected": {
+   "outcome": "duplicate"
+  },
+  "payload": {
+   "lead_id": "L-0169",
+   "submitted_at": "2026-11-02T16:01:00+00:00",
+   "first_name": "Kofi",
+   "last_name": "Jansen",
+   "email": "contact13@deltapoint.example.com",
+   "company_name": "Deltapoint",
+   "company_domain": "deltapoint.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "same person, same product",
+  "wave": 3,
+  "expected": {
+   "outcome": "duplicate"
+  },
+  "payload": {
+   "lead_id": "L-0170",
+   "submitted_at": "2026-11-02T19:06:00+00:00",
+   "first_name": "Hanna",
+   "last_name": "Haddad",
+   "email": "contact18@harborfield.example.com",
+   "company_name": "Harborfield",
+   "company_domain": "harborfield.example.com",
+   "country": "NL",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "webinar",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "same person, same product",
+  "wave": 3,
+  "expected": {
+   "outcome": "duplicate"
+  },
+  "payload": {
+   "lead_id": "L-0171",
+   "submitted_at": "2026-11-05T08:09:00+00:00",
+   "first_name": "Bruno",
+   "last_name": "Abara",
+   "email": "contact117@fjordbridge.example.com",
+   "company_name": "Fjordbridge",
+   "company_domain": "fjordbridge.example.com",
+   "country": "SE",
+   "requested_demo": true,
+   "product_interest": "integrations",
+   "team_size": 37,
+   "source": "newsletter",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "same person, same product",
+  "wave": 3,
+  "expected": {
+   "outcome": "duplicate"
+  },
+  "payload": {
+   "lead_id": "L-0172",
+   "submitted_at": "2026-11-05T01:22:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "Fischer",
+   "email": "contact106@fjordforge.example.com",
+   "company_name": "Fjordforge",
+   "company_domain": "fjordforge.example.com",
+   "country": "ES",
+   "requested_demo": true,
+   "product_interest": "analytics",
+   "team_size": 617,
+   "source": "referral",
+   "message": "We want to migrate this quarter.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "same person, same product",
+  "wave": 3,
+  "expected": {
+   "outcome": "duplicate"
+  },
+  "payload": {
+   "lead_id": "L-0173",
+   "submitted_at": "2026-11-05T11:51:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "Ivanova",
+   "email": "contact123@deltapoint.example.com",
+   "company_name": "Deltapoint",
+   "company_domain": "deltapoint.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "event",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "same person, same product",
+  "wave": 3,
+  "expected": {
+   "outcome": "duplicate"
+  },
+  "payload": {
+   "lead_id": "L-0174",
+   "submitted_at": "2026-11-05T05:41:00+00:00",
+   "first_name": "Inès",
+   "last_name": "Ivanova",
+   "email": "contact113@alderloom.example.com",
+   "company_name": "Alderloom",
+   "company_domain": "alderloom.example.com",
+   "country": "ES",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": 4,
+   "source": "event",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "same person, same product",
+  "wave": 3,
+  "expected": {
+   "outcome": "duplicate"
+  },
+  "payload": {
+   "lead_id": "L-0175",
+   "submitted_at": "2026-11-03T07:26:00+00:00",
+   "first_name": "Aiko",
+   "last_name": "García",
+   "email": "contact38@deltaworks.example.com",
+   "company_name": "Deltaworks",
+   "company_domain": "deltaworks.example.com",
+   "country": "NL",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": 27,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "same person, same product",
+  "wave": 3,
+  "expected": {
+   "outcome": "duplicate"
+  },
+  "payload": {
+   "lead_id": "L-0176",
+   "submitted_at": "2026-11-02T08:37:00+00:00",
+   "first_name": "Bruno",
+   "last_name": "García",
+   "email": "contact1@indigoloom.example.com",
+   "company_name": "Indigoloom",
+   "company_domain": "indigoloom.example.com",
+   "country": "BE",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 587,
+   "source": "webinar",
+   "message": "We want to migrate this quarter.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "same person, same product",
+  "wave": 3,
+  "expected": {
+   "outcome": "duplicate"
+  },
+  "payload": {
+   "lead_id": "L-0177",
+   "submitted_at": "2026-11-04T05:38:00+00:00",
+   "first_name": "Farah",
+   "last_name": " Jansen  ",
+   "email": "  CONTACT74@COBALTFORGE.EXAMPLE.COM ",
+   "company_name": "Cobaltforge",
+   "company_domain": "WWW.cobaltforge.example.com",
+   "country": "BE",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": 17,
+   "source": "webinar",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "same person, same product",
+  "wave": 3,
+  "expected": {
+   "outcome": "duplicate"
+  },
+  "payload": {
+   "lead_id": "L-0178",
+   "submitted_at": "2026-11-02T23:25:00+00:00",
+   "first_name": "Aiko",
+   "last_name": "Bianchi",
+   "email": "contact25@deltaforge.example.com",
+   "company_name": "Deltaforge",
+   "company_domain": "deltaforge.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": null,
+   "source": "event",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "same person, same product",
+  "wave": 3,
+  "expected": {
+   "outcome": "duplicate"
+  },
+  "payload": {
+   "lead_id": "L-0179",
+   "submitted_at": "2026-11-03T04:21:00+00:00",
+   "first_name": "Goran",
+   "last_name": "Fischer",
+   "email": "contact33@juniperpoint.example.com",
+   "company_name": "Juniperpoint",
+   "company_domain": "juniperpoint.example.com",
+   "country": "ES",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": null,
+   "source": "newsletter",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "same person, same product",
+  "wave": 3,
+  "expected": {
+   "outcome": "duplicate"
+  },
+  "payload": {
+   "lead_id": "L-0180",
+   "submitted_at": "2026-11-05T04:27:00+00:00",
+   "first_name": "Bruno",
+   "last_name": "Costa",
+   "email": "contact111@indigoloom.example.com",
+   "company_name": "Indigoloom",
+   "company_domain": "indigoloom.example.com",
+   "country": "FR",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 259,
+   "source": "website",
+   "message": "We want to migrate this quarter.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "same person, same product",
+  "wave": 3,
+  "expected": {
+   "outcome": "duplicate"
+  },
+  "payload": {
+   "lead_id": "L-0181",
+   "submitted_at": "2026-11-03T14:50:00+00:00",
+   "first_name": "Farah",
+   "last_name": "Ivanova",
+   "email": "contact50@emberfield.example.com",
+   "company_name": "Emberfield",
+   "company_domain": "emberfield.example.com",
+   "country": "IT",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": null,
+   "source": "event",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "same person, same product",
+  "wave": 3,
+  "expected": {
+   "outcome": "duplicate"
+  },
+  "payload": {
+   "lead_id": "L-0182",
+   "submitted_at": "2026-11-04T03:10:00+00:00",
+   "first_name": "Inès",
+   "last_name": "Abara",
+   "email": "contact70@indigopoint.example.com",
+   "company_name": "Indigopoint",
+   "company_domain": "indigopoint.example.com",
+   "country": "FR",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "same person, same product",
+  "wave": 3,
+  "expected": {
+   "outcome": "duplicate"
+  },
+  "payload": {
+   "lead_id": "L-0183",
+   "submitted_at": "2026-11-05T09:23:00+00:00",
+   "first_name": "Goran",
+   "last_name": "Bianchi",
+   "email": "contact119@fjordpoint.example.com",
+   "company_name": "Fjordpoint",
+   "company_domain": "fjordpoint.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "automation",
+   "team_size": 574,
+   "source": "referral",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "same person, same product",
+  "wave": 3,
+  "expected": {
+   "outcome": "duplicate"
+  },
+  "payload": {
+   "lead_id": "L-0184",
+   "submitted_at": "2026-11-03T08:03:00+00:00",
+   "first_name": "Goran",
+   "last_name": "Dubois",
+   "email": "contact39@juniperforge.example.com",
+   "company_name": "Juniperforge",
+   "company_domain": "juniperforge.example.com",
+   "country": "NL",
+   "requested_demo": true,
+   "product_interest": "integrations",
+   "team_size": 43,
+   "source": "newsletter",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "same person, same product",
+  "wave": 3,
+  "expected": {
+   "outcome": "duplicate"
+  },
+  "payload": {
+   "lead_id": "L-0185",
+   "submitted_at": "2026-11-03T16:41:00+00:00",
+   "first_name": "Lena",
+   "last_name": "Ivanova",
+   "email": "contact53@granitefield.example.com",
+   "company_name": "Granitefield",
+   "company_domain": "granitefield.example.com",
+   "country": "DE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "event",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "exact resend",
+  "wave": 3,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD",
+   "replayed": true
+  },
+  "payload": {
+   "lead_id": "L-0083",
+   "submitted_at": "2026-11-04T11:11:00+00:00",
+   "first_name": "Chloé",
+   "last_name": "Eriksen",
+   "email": "contact83@harborforge.example.com",
+   "company_name": "Harborforge",
+   "company_domain": "harborforge.example.com",
+   "country": "SE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "event",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "exact resend",
+  "wave": 3,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT",
+   "replayed": true
+  },
+  "payload": {
+   "lead_id": "L-0041",
+   "submitted_at": "2026-11-03T09:17:00+00:00",
+   "first_name": "Goran",
+   "last_name": "Eriksen",
+   "email": "contact41@indigobridge.example.com",
+   "company_name": "Indigobridge",
+   "company_domain": "indigobridge.example.com",
+   "country": "SE",
+   "requested_demo": true,
+   "product_interest": "analytics",
+   "team_size": 691,
+   "source": "website",
+   "message": "What is the pricing for our team?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "exact resend",
+  "wave": 3,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT",
+   "replayed": true
+  },
+  "payload": {
+   "lead_id": "L-0076",
+   "submitted_at": "2026-11-04T06:52:00+00:00",
+   "first_name": "Elif",
+   "last_name": "Ivanova",
+   "email": "contact76@birchpoint.example.com",
+   "company_name": "Birchpoint",
+   "company_domain": "birchpoint.example.com",
+   "country": "PL",
+   "requested_demo": true,
+   "product_interest": "automation",
+   "team_size": 273,
+   "source": "website",
+   "message": "We want to migrate this quarter.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "exact resend",
+  "wave": 3,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD",
+   "replayed": true
+  },
+  "payload": {
+   "lead_id": "L-0008",
+   "submitted_at": "2026-11-02T12:56:00+00:00",
+   "first_name": "Elif",
+   "last_name": "Fischer",
+   "email": "contact8@granitepoint.example.com",
+   "company_name": "Granitepoint",
+   "company_domain": "granitepoint.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": 29,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "exact resend",
+  "wave": 3,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM",
+   "replayed": true
+  },
+  "payload": {
+   "lead_id": "L-0027",
+   "submitted_at": "2026-11-03T00:39:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "Dubois",
+   "email": "contact27@emberloom.example.com",
+   "company_name": "Emberloom",
+   "company_domain": "emberloom.example.com",
+   "country": "IT",
+   "requested_demo": false,
+   "product_interest": "analytics",
+   "team_size": 153,
+   "source": "referral",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "exact resend",
+  "wave": 3,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD",
+   "replayed": true
+  },
+  "payload": {
+   "lead_id": "L-0050",
+   "submitted_at": "2026-11-03T14:50:00+00:00",
+   "first_name": "Farah",
+   "last_name": "Ivanova",
+   "email": "contact50@emberfield.example.com",
+   "company_name": "Emberfield",
+   "company_domain": "emberfield.example.com",
+   "country": "IT",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": null,
+   "source": "event",
+   "message": "Our reports take too long.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "exact resend",
+  "wave": 3,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD",
+   "replayed": true
+  },
+  "payload": {
+   "lead_id": "L-0120",
+   "submitted_at": "2026-11-05T10:00:00+00:00",
+   "first_name": "Lena",
+   "last_name": "Jansen",
+   "email": "contact120@alderpoint.example.com",
+   "company_name": "Alderpoint",
+   "company_domain": "alderpoint.example.com",
+   "country": "DE",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": null,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "exact resend",
+  "wave": 3,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM",
+   "replayed": true
+  },
+  "payload": {
+   "lead_id": "L-0099",
+   "submitted_at": "2026-11-04T21:03:00+00:00",
+   "first_name": "Chloé",
+   "last_name": "Abara",
+   "email": "contact99@emberpoint.example.com",
+   "company_name": "Emberpoint",
+   "company_domain": "emberpoint.example.com",
+   "country": "FR",
+   "requested_demo": true,
+   "product_interest": "integrations",
+   "team_size": 35,
+   "source": "event",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "exact resend",
+  "wave": 3,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD",
+   "replayed": true
+  },
+  "payload": {
+   "lead_id": "L-0020",
+   "submitted_at": "2026-11-02T20:20:00+00:00",
+   "first_name": "Dario",
+   "last_name": "Costa",
+   "email": "contact20@deltabridge.example.com",
+   "company_name": "Deltabridge",
+   "company_domain": "deltabridge.example.com",
+   "country": "DE",
+   "requested_demo": false,
+   "product_interest": "integrations",
+   "team_size": null,
+   "source": "webinar",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "exact resend",
+  "wave": 3,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD",
+   "replayed": true
+  },
+  "payload": {
+   "lead_id": "L-0093",
+   "submitted_at": "2026-11-04T17:21:00+00:00",
+   "first_name": "Kofi",
+   "last_name": "Eriksen",
+   "email": "contact93@deltaworks.example.com",
+   "company_name": "Deltaworks",
+   "company_domain": "deltaworks.example.com",
+   "country": "IT",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": null,
+   "source": "webinar",
+   "message": null,
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "exact resend",
+  "wave": 3,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT",
+   "replayed": true
+  },
+  "payload": {
+   "lead_id": "L-0101",
+   "submitted_at": "2026-11-04T22:17:00+00:00",
+   "first_name": "Dario",
+   "last_name": "Fischer",
+   "email": "contact101@fjordloom.example.com",
+   "company_name": "Fjordloom",
+   "company_domain": "fjordloom.example.com",
+   "country": "BE",
+   "requested_demo": true,
+   "product_interest": "analytics",
+   "team_size": 459,
+   "source": "referral",
+   "message": "Can we start a trial?",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "exact resend",
+  "wave": 3,
+  "expected": {
+   "outcome": "accepted",
+   "category": "COLD",
+   "replayed": true
+  },
+  "payload": {
+   "lead_id": "L-0003",
+   "submitted_at": "2026-11-02T09:51:00+00:00",
+   "first_name": "Lena",
+   "last_name": "Jansen",
+   "email": "contact3@alderloom.example.com",
+   "company_name": "Alderloom",
+   "company_domain": "alderloom.example.com",
+   "country": "PL",
+   "requested_demo": false,
+   "product_interest": "other",
+   "team_size": 10,
+   "source": "event",
+   "message": "We compare several tools.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "exact resend",
+  "wave": 3,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM",
+   "replayed": true
+  },
+  "payload": {
+   "lead_id": "L-0094",
+   "submitted_at": "2026-11-04T17:58:00+00:00",
+   "first_name": "Elif",
+   "last_name": " Fischer  ",
+   "email": "  CONTACT94@JUNIPERFORGE.EXAMPLE.COM ",
+   "company_name": "Juniperforge",
+   "company_domain": "WWW.juniperforge.example.com",
+   "country": "BE",
+   "requested_demo": false,
+   "product_interest": "analytics",
+   "team_size": 862,
+   "source": "website",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "exact resend",
+  "wave": 3,
+  "expected": {
+   "outcome": "accepted",
+   "category": "WARM",
+   "replayed": true
+  },
+  "payload": {
+   "lead_id": "L-0024",
+   "submitted_at": "2026-11-02T22:48:00+00:00",
+   "first_name": "Farah",
+   "last_name": " Ivanova  ",
+   "email": "  CONTACT24@COBALTPOINT.EXAMPLE.COM ",
+   "company_name": "Cobaltpoint",
+   "company_domain": "WWW.cobaltpoint.example.com",
+   "country": "BE",
+   "requested_demo": true,
+   "product_interest": "other",
+   "team_size": 7,
+   "source": "webinar",
+   "message": "Please send an overview.",
+   "consent_to_processing": true
+  }
+ },
+ {
+  "case": "exact resend",
+  "wave": 3,
+  "expected": {
+   "outcome": "accepted",
+   "category": "HOT",
+   "replayed": true
+  },
+  "payload": {
+   "lead_id": "L-0071",
+   "submitted_at": "2026-11-04T03:47:00+00:00",
+   "first_name": "Jonas",
+   "last_name": "Costa",
+   "email": "contact71@emberworks.example.com",
+   "company_name": "Emberworks",
+   "company_domain": "emberworks.example.com",
+   "country": "IT",
+   "requested_demo": true,
+   "product_interest": "analytics",
+   "team_size": 631,
+   "source": "event",
+   "message": "Can we start a trial?",
+   "consent_to_processing": true
+  }
+ }
+]
