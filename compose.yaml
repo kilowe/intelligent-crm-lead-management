@@ -1,0 +1,80 @@
+name: crm-leads
+
+x-app: &app
+  build: .
+  image: intelligent-crm-lead-management:local
+  environment: &app-env
+    DATABASE_URL: postgresql+psycopg://leads:${POSTGRES_PASSWORD:?run make env first}@db:5432/leads
+    OPERATOR_API_KEY: ${OPERATOR_API_KEY:?run make env first}
+    CRM_BACKEND: ${CRM_BACKEND:-mock}
+    MOCK_FAULT_EVERY: ${MOCK_FAULT_EVERY:-0}
+    HUBSPOT_TOKEN: ${HUBSPOT_TOKEN:-}
+    HUBSPOT_PORTAL_ID: ${HUBSPOT_PORTAL_ID:-}
+    HUBSPOT_PIPELINE_ID: ${HUBSPOT_PIPELINE_ID:-}
+    HUBSPOT_STAGE_MAP: ${HUBSPOT_STAGE_MAP:-}
+
+services:
+  db:
+    image: postgres:17.12-alpine
+    environment:
+      POSTGRES_USER: leads
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?run make env first}
+      POSTGRES_DB: leads
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U leads -d leads -h 127.0.0.1"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  migrate:
+    <<: *app
+    command: ["alembic", "upgrade", "head"]
+    depends_on:
+      db: { condition: service_healthy }
+
+  api:
+    <<: *app
+    ports:
+      - "127.0.0.1:${API_PORT:-8000}:8000"
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8000/health', timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 20
+
+  worker:
+    <<: *app
+    command: ["python", "-m", "app.worker"]
+    restart: unless-stopped
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+
+  # Runs scripts against the running API: demo, benchmark, reports, HubSpot setup.
+  tools:
+    <<: *app
+    profiles: ["tools"]
+    environment:
+      <<: *app-env
+      API_URL: http://api:8000
+    volumes:
+      - ./reports:/srv/reports
+    depends_on:
+      db: { condition: service_healthy }
+
+  # Uses its own database, created and dropped by the test session. HubSpot settings
+  # are blanked so that no test can reach a real account.
+  tests:
+    <<: *app
+    profiles: ["tools"]
+    environment:
+      TEST_ADMIN_URL: postgresql+psycopg://leads:${POSTGRES_PASSWORD:?run make env first}@db:5432/leads
+    command: ["pytest", "-p", "no:cacheprovider"]
+    depends_on:
+      db: { condition: service_healthy }
+
+volumes:
+  db-data:

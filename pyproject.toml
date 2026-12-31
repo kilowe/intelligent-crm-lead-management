@@ -1,0 +1,39 @@
+[project]
+name = "intelligent-crm-lead-management"
+version = "0.1.0"
+description = "Lead intake, rule-based qualification and CRM synchronisation, with a local mock and a HubSpot adapter"
+requires-python = ">=3.13"
+dependencies = [
+  "alembic==1.20.1",
+  "fastapi==0.170.8",
+  "httpx==0.29.0",
+  "psycopg[binary]==3.3.11",
+  "pydantic==2.14.4",
+  "pydantic-settings==2.16.4",
+  "sqlalchemy==2.1.10",
+  "uvicorn==0.58.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "ruff==0.17.8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+filterwarnings = [
+  # The HTTP client is pinned on purpose; the test client still supports it.
+  "ignore:Using `httpx` with `starlette.testclient` is deprecated",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+# FastAPI declares dependencies as default arguments.
+ignore = ["B008"]
+
+[tool.ruff.lint.per-file-ignores]
+# The environment has to be set before the application is imported.
+"tests/conftest.py" = ["E402"]
