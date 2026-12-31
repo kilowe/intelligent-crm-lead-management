@@ -37,7 +37,8 @@ flowchart LR
 | Intake, scoring, queue, retries, reporting | Run for real against PostgreSQL |
 | Sync with the mock CRM | Run for real. The mock is a local stand-in, not HubSpot |
 | HubSpot adapter | Requests tested against an imitation server written from the public docs |
-| HubSpot with a real test account | **Not done yet.** Needs an account and a key, see [setup](docs/setup_hubspot.md) |
+| HubSpot with a real test account | Run for real on 31 December 2026: 20 companies, 20 contacts and 16 deals, no duplicates after three runs. [Details](docs/hubspot_test_run.md) |
+| Retries during a real HubSpot outage or rate limit | **Not seen.** HubSpot never failed during the test |
 
 ## Try it
 
@@ -124,7 +125,7 @@ The categories also matched the annotations every time. That shows the rules do 
 
 ## Limits
 
-- The HubSpot path has not run against a real account.
+- HubSpot was only tested with a free developer test account and a small batch.
 - Only reserved domains such as `example.com` are accepted. This keeps real people out, and it would have to change for real use.
 - `POST /leads` has no login and no rate limit. It is bound to localhost and expects a form back end in front of it.
 - Review and stage changes are API calls. There is no screen for them.
@@ -135,7 +136,8 @@ The categories also matched the annotations every time. That shows the rules do 
 
 - [Architecture](docs/architecture.md): data model, duplicate handling, queue
 - [CRM mapping](docs/crm_mapping.md): objects, fields, associations, error classes
-- [HubSpot setup](docs/setup_hubspot.md): test account, scopes, smoke test
+- [HubSpot setup](docs/setup_hubspot.md): test account, scopes, commands
+- [HubSpot test run](docs/hubspot_test_run.md): what happened in a real test account
 - [Governance](docs/governance.md): personal data, human decisions
 - [Test report](docs/test_report.md): what ran, and what did not
 - [Interview walkthrough](docs/interview_walkthrough.md)

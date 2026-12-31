@@ -57,5 +57,5 @@ After fixing the cause, `make requeue` puts failed jobs back.
 
 - The search index can lag behind, and allows five requests per second. It is therefore only used to find companies created by others.
 - If two records with the same domain already exist, the oldest one is used. Nothing is merged.
-- HubSpot does not support partial contact upserts by email. The adapter sends every value it has and leaves out empty ones. How the account treats the omitted ones is something to look at in the smoke test.
+- HubSpot does not support partial contact upserts by email. The adapter sends every value it has and leaves out empty ones. How HubSpot treats the omitted ones was not checked.
 - If a linked record is deleted in HubSpot, the next association fails as `invalid`. The app does not recreate it.

@@ -2,7 +2,7 @@
 
 The project works without this. Follow it only to try the real adapter.
 
-**Status:** these steps come from the HubSpot documentation and the commands exist, but nobody has completed them with a real account for this project yet. Without a key the commands stop with a message. With a made-up key, HubSpot's server answered 401 and the adapter stopped as intended.
+**Status:** completed with a real developer test account on 31 December 2026, see [the test run](hubspot_test_run.md).
 
 ## 1. Create a test account
 
@@ -16,7 +16,7 @@ Test accounts expire after 90 days without API calls.
 
 ## 2. Create a key with few rights
 
-Inside the **test account**, create a [service key](https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/account-service-keys): **Development > Keys > Service keys > Create service key**. If the test account does not offer service keys, a private app with a static token accepts the same scopes.
+Inside the **test account**, create a [service key](https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/account-service-keys): **Development > Keys > Service keys > Create service key**. If the menu does not load, `https://app-eu1.hubspot.com/service-keys/<account number>` opened the page directly for an account in the EU. HubSpot does not document that address.
 
 | Scope | Needed for |
 |---|---|
@@ -66,13 +66,15 @@ It writes two companies, three contacts and three deals, all fictional, then doe
 
 It refuses to run if the number you type, the number in `.env` and the number HubSpot reports are not the same, or if HubSpot does not call the account `DEVELOPER_TEST` or `SANDBOX`.
 
-Things worth looking at in the account afterwards:
+## 6. Send a batch through the whole application
 
-- Was an extra company created automatically for a contact?
-- Is the subdomain in `domain` stored as sent?
-- Were the `example.com` addresses accepted?
+```bash
+make hubspot-demo PORTAL=<account number>
+```
 
-## 6. Sync the leads (optional)
+It sends 36 fictional submissions through the API and the worker, then counts what HubSpot stores. You can run it again, also after `make destroy`: the numbers in HubSpot must not change. Run `make up` afterwards to go back to the mock.
+
+## 7. Sync your own leads (optional)
 
 Set `CRM_BACKEND=hubspot` and run `make up`. From then on, new accepted leads go to the test account. `make demo` compares its result with the mock tables, so it stays a mock-only command.
 

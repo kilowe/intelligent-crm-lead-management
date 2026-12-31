@@ -45,10 +45,10 @@ Because waiting does not repair a key. The worker stops, the other leads stay in
 Its lease expires after three minutes and the job is done again. I killed the worker with `SIGKILL` in the middle of a sync to check: every lead arrived once.
 
 **Why is the mock not proof that HubSpot works?**
-The mock and the imitation server only know what I read in the documentation. Real accounts have settings, automations and undocumented behaviour. That is why there is a separate smoke test and why the README says it has not run.
+The mock and the imitation server only know what I read in the documentation. Real accounts have settings, automations and undocumented behaviour. That is why I also ran it against a real test account: three runs, the last one with an empty local database, and no duplicates. HubSpot never failed during those runs, so the retries are still only proven with the mock.
 
 **What must stay with people?**
 Uncertain leads, stage changes, and whether somebody is contacted.
 
 **What would you do next?**
-Run the smoke test on a test account, add a small review screen, then retention rules and user accounts.
+Add a small review screen, then retention rules and user accounts.
